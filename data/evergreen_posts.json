@@ -1,32 +1,5 @@
 [
   {
-    "headline": "Doctor Doom's Classic Origin and Comic History",
-    "post": "Did you know that the iconic supervillain Doctor Doom first appeared in The Fantastic Four #5 back in July 1962, created by writer-editor Stan Lee and artist Jack Kirby? In the comics, he is the monarch of Latveria and a master of both science and sorcery, serving as the ultimate archenemy to Mister Fantastic and the Fantastic Four.\n\nAre you excited to see Robert Downey Jr. take on this complex character in Avengers: Doomsday?\n\n#DoctorDoom #MarvelComics #FantasticFour",
-    "source": "Wikipedia",
-    "source_url": "https://en.wikipedia.org/wiki/Doctor_Doom",
-    "original_title": "Throwback fan trivia about Doctor Doom: how Doctor Doom connects to Avengers: Doomsday. Only use connections that are stated in the texts. Pick ONE specific fact from the text. Do not present it as breaking news.",
-    "kind": "card",
-    "key": "doomsday:doctor-doom",
-    "type": "doomsday",
-    "photo_queries": [
-      "Doctor Doom"
-    ]
-  },
-  {
-    "headline": "Jacob Batalon lost 102 pounds for Ned Leeds",
-    "post": "Jacob Batalon lost 102 pounds for his role in Spider-Man: No Way Home. The actor plays Ned Leeds, who is Peter Parker's best friend in the Marvel Cinematic Universe.\n\nDid you prefer Ned's magical sling ring moments or his buddy dynamic with Tom Holland? 🕷️✨\n\n#SpiderManNoWayHome #JacobBatalon #MCU",
-    "source": "Wikipedia",
-    "source_url": "https://en.wikipedia.org/wiki/Spider-Man%3A_No_Way_Home",
-    "original_title": "Throwback fan trivia about Spider-Man: No Way Home: an interesting behind-the-scenes production fact. Pick ONE specific fact from the text. Do not present it as breaking news.",
-    "kind": "card",
-    "key": "evergreen:spider-man-no-way-home:an-interesting-behind-the-scenes-production-fact",
-    "type": "evergreen",
-    "photo_queries": [
-      "Spider-Man No Way Home",
-      "Tom Holland"
-    ]
-  },
-  {
     "headline": "Black Panther: Shuri ranked smarter than Tony Stark",
     "post": "Executive producer Nate Moore stated that Shuri is the smartest person in the world, even surpassing Tony Stark. Chadwick Boseman starred as T'Challa in the 2018 Marvel Cinematic Universe film directed by Ryan Coogler.\n\nDid executive producer Nate Moore make the right call ranking Shuri above Tony Stark?\n\n#Entertainment #Hollywood #PopCulture",
     "source": "Wikipedia",
@@ -119,6 +92,20 @@
     "type": "evergreen",
     "photo_queries": [
       "Henry Cavill"
+    ]
+  },
+  {
+    "headline": "Andor season 2: Benjamin Bratt replaces Jimmy Smits",
+    "post": "Benjamin Bratt portrays Bail Organa in season two of Andor. The actor took over the role from Jimmy Smits due to scheduling conflicts. Did you prefer the original casting or are you excited for this new version in the Star Wars series?\n\n#StarWars #Andor #BailOrgana",
+    "source": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/Andor",
+    "original_title": "Throwback fan trivia about Andor: a casting story: who else was considered or how the cast got their roles. Pick ONE specific fact from the text. Do not present it as breaking news.",
+    "kind": "card",
+    "key": "evergreen:andor-tv-series:a-casting-story-who-else-was-considered-or-how-the-cast-got-their-roles",
+    "type": "evergreen",
+    "photo_queries": [
+      "Diego Luna",
+      "Star Wars"
     ]
   }
 ]
