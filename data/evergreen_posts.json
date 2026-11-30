@@ -1,18 +1,5 @@
 [
   {
-    "headline": "Benedict Cumberbatch adjusted schedule for Doctor Strange",
-    "post": "Benedict Cumberbatch was chosen for the eponymous role in Doctor Strange in December 2014, necessitating a schedule change to work around his other commitments. This gave director Scott Derrickson time to work on the script himself, for which he brought C. Robert Cargill on to help.\n\nPrincipal photography began in November 2015 in Nepal, before moving to England and wrapping up in New York City in April 2016. The film later grossed $677.8 million worldwide.\n\nDid Cumberbatch's casting make this your favorite Phase Three movie?\n\n#DoctorStrange #BenedictCumberbatch #Marvel",
-    "source": "Wikipedia",
-    "source_url": "https://en.wikipedia.org/wiki/Doctor_Strange_%282016_film%29",
-    "original_title": "Throwback fan trivia about Doctor Strange (2016 film): how the film shaped later superhero or sci-fi movies. Pick ONE specific fact from the text. Do not present it as breaking news.",
-    "kind": "card",
-    "key": "evergreen:doctor-strange-2016-film:how-the-film-shaped-later-superhero-or-sci-fi-movies",
-    "type": "evergreen",
-    "photo_queries": [
-      "Benedict Cumberbatch"
-    ]
-  },
-  {
     "headline": "No Way Home grossed 1.921 billion dollars",
     "post": "Spider-Man: No Way Home grossed $1.921 billion worldwide to become the highest-grossing film released by Sony Pictures at the time. The 2021 blockbuster brought together heroes and villains across multiple cinematic universes 🕷️🎬\n\nDid Andrew Garfield and Tobey Maguire steal the show, or did Tom Holland deliver the ultimate emotional punch? 🕸️\n\n#SpiderMan #NoWayHome #MCU",
     "source": "Wikipedia",
@@ -107,6 +94,19 @@
     "photo_queries": [
       "Diego Luna",
       "Star Wars"
+    ]
+  },
+  {
+    "headline": "Tom Hiddleston originally auditioned to play Thor",
+    "post": "Before landing the role of Loki, Tom Hiddleston originally auditioned to play the crown prince of Asgard himself. Director Kenneth Branagh ultimately decided that the actor's talents would be better harnessed playing the God of Mischief instead. Would you have wanted to see Hiddleston wield Mjölnir, or is he the ultimate MCU villain as Loki?\n\n#TomHiddleston #Thor #MarvelCinematicUniverse",
+    "source": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/Thor_%28film%29",
+    "original_title": "Throwback fan trivia about Thor (film): how the film shaped later superhero or sci-fi movies. Pick ONE specific fact from the text. Do not present it as breaking news.",
+    "kind": "card",
+    "key": "evergreen:thor-film:how-the-film-shaped-later-superhero-or-sci-fi-movies",
+    "type": "evergreen",
+    "photo_queries": [
+      "Chris Hemsworth"
     ]
   }
 ]
