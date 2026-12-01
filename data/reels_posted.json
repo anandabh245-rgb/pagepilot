@@ -1448,5 +1448,11 @@
     "headline": "Tom Cruise operated a camera for Star Wars: Starfighter",
     "type": "news",
     "posted_at": "2026-12-01T14:01:59.107944+00:00"
+  },
+  {
+    "key": "evergreen:the-dark-knight:a-box-office-record-or-release-fact",
+    "headline": "The Dark Knight: First IMAX blockbuster",
+    "type": "evergreen",
+    "posted_at": "2026-12-01T17:16:23.115237+00:00"
   }
 ]
