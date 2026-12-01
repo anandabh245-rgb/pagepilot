@@ -1460,5 +1460,11 @@
     "headline": "Blade Runner 2099 Debuts at Number One",
     "type": "news",
     "posted_at": "2026-12-01T19:16:17.164112+00:00"
+  },
+  {
+    "key": "https://comicbook.com/movies/news/doomsday-footage-just-spoiled-an-original-avengers-team-up-a-new-doctor-doom-power/",
+    "headline": "Avengers: Doomsday International Spot Shows Doctor Doom Power",
+    "type": "doomsday",
+    "posted_at": "2026-12-01T22:16:44.714596+00:00"
   }
 ]
