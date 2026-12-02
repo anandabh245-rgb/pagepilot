@@ -1,33 +1,5 @@
 [
   {
-    "headline": "Return of the Jedi used Blue Harvest",
-    "post": "Steven Spielberg was considered to direct Return of the Jedi before Richard Marquand signed on to the project. Steven Spielberg was banned from directing due to separate feuds with the Directors Guild of America.\n\nUpdates will follow.\n\n#Entertainment #Hollywood #PopCulture",
-    "source": "Wikipedia",
-    "source_url": "https://en.wikipedia.org/wiki/Return_of_the_Jedi",
-    "original_title": "Throwback fan trivia about Return of the Jedi: a box office, record or release fact. Pick ONE specific fact from the text. Do not present it as breaking news.",
-    "kind": "card",
-    "key": "evergreen:return-of-the-jedi:a-box-office-record-or-release-fact",
-    "type": "evergreen",
-    "photo_queries": [
-      "Star Wars",
-      "Mark Hamill"
-    ]
-  },
-  {
-    "headline": "The Dark Knight: First IMAX blockbuster",
-    "post": "The Dark Knight was the first major motion picture to be filmed with high-resolution IMAX cameras. Christopher Nolan avoided using computer-generated imagery unless necessary, insisting on practical stunts.\n\nUpdates will follow.\n\n#Entertainment #Hollywood #PopCulture",
-    "source": "Wikipedia",
-    "source_url": "https://en.wikipedia.org/wiki/The_Dark_Knight",
-    "original_title": "Throwback fan trivia about The Dark Knight: a box office, record or release fact. Pick ONE specific fact from the text. Do not present it as breaking news.",
-    "kind": "card",
-    "key": "evergreen:the-dark-knight:a-box-office-record-or-release-fact",
-    "type": "evergreen",
-    "photo_queries": [
-      "Christopher Nolan",
-      "Christian Bale"
-    ]
-  },
-  {
     "headline": "Gal Gadot was originally offered Man of Steel role",
     "post": "Gal Gadot was offered the role of Faora-Ul in Man of Steel, but declined because she was pregnant at the time. This allowed her to be cast later as Wonder Woman in the sequel. Would you rather see her as a Kryptonian warrior or as an Amazon superhero?\n\n#ManOfSteel #GalGadot #DCComics",
     "source": "Wikipedia",
@@ -106,6 +78,32 @@
     "photo_queries": [
       "Iron Man",
       "Robert Downey Jr"
+    ]
+  },
+  {
+    "headline": "Superman 1978: Clint Eastwood turned down the role",
+    "post": "Clint Eastwood reportedly turned down the chance to star in the 1978 superhero classic because he felt the part simply was not for him. Meanwhile, Christopher Reeve beat out over 200 other actors to secure the iconic lead role.\n\nWould you have wanted to see Eastwood wear the red and blue cape, or was Reeve the ultimate choice?\n\n#Superman #DCComics #ThrowbackTrivia",
+    "source": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/Superman_%281978_film%29",
+    "original_title": "Throwback fan trivia about Superman (1978 film): an interesting behind-the-scenes production fact. Pick ONE specific fact from the text. Do not present it as breaking news.",
+    "kind": "card",
+    "key": "evergreen:superman-1978-film:an-interesting-behind-the-scenes-production-fact",
+    "type": "evergreen",
+    "photo_queries": [
+      "Christopher Reeve"
+    ]
+  },
+  {
+    "headline": "Fox traded Ego rights for Negasonic Teenage Warhead",
+    "post": "Fox needed permission from Marvel to change Negasonic Teenage Warhead's powers into a literal warhead. Tim Miller secured this after talking with Kevin Feige in exchange for giving Marvel Studios the film rights to Ego the Living Planet for Guardians of the Galaxy Vol. 2. 🤖💥\n\nWould you have traded Ego for that explosive power swap?\n\n#Deadpool #Marvel #XMen",
+    "source": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/Deadpool_%28film%29",
+    "original_title": "Throwback fan trivia about Deadpool (film): an interesting behind-the-scenes production fact. Pick ONE specific fact from the text. Do not present it as breaking news.",
+    "kind": "card",
+    "key": "evergreen:deadpool-film:an-interesting-behind-the-scenes-production-fact",
+    "type": "evergreen",
+    "photo_queries": [
+      "Ryan Reynolds"
     ]
   }
 ]
