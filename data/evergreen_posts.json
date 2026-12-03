@@ -1,46 +1,5 @@
 [
   {
-    "headline": "Gal Gadot was originally offered Man of Steel role",
-    "post": "Gal Gadot was offered the role of Faora-Ul in Man of Steel, but declined because she was pregnant at the time. This allowed her to be cast later as Wonder Woman in the sequel. Would you rather see her as a Kryptonian warrior or as an Amazon superhero?\n\n#ManOfSteel #GalGadot #DCComics",
-    "source": "Wikipedia",
-    "source_url": "https://en.wikipedia.org/wiki/Man_of_Steel_%28film%29",
-    "original_title": "Throwback fan trivia about Man of Steel (film): an interesting behind-the-scenes production fact. Pick ONE specific fact from the text. Do not present it as breaking news.",
-    "kind": "card",
-    "key": "evergreen:man-of-steel-film:an-interesting-behind-the-scenes-production-fact",
-    "type": "evergreen",
-    "photo_queries": [
-      "Henry Cavill"
-    ]
-  },
-  {
-    "headline": "Andor season 2: Benjamin Bratt replaces Jimmy Smits",
-    "post": "Benjamin Bratt portrays Bail Organa in season two of Andor. The actor took over the role from Jimmy Smits due to scheduling conflicts. Did you prefer the original casting or are you excited for this new version in the Star Wars series?\n\n#StarWars #Andor #BailOrgana",
-    "source": "Wikipedia",
-    "source_url": "https://en.wikipedia.org/wiki/Andor",
-    "original_title": "Throwback fan trivia about Andor: a casting story: who else was considered or how the cast got their roles. Pick ONE specific fact from the text. Do not present it as breaking news.",
-    "kind": "card",
-    "key": "evergreen:andor-tv-series:a-casting-story-who-else-was-considered-or-how-the-cast-got-their-roles",
-    "type": "evergreen",
-    "photo_queries": [
-      "Diego Luna",
-      "Star Wars"
-    ]
-  },
-  {
-    "headline": "Benjamin Bratt Replaces Jimmy Smits in Andor",
-    "post": "Benjamin Bratt replaced Jimmy Smits as Bail Organa in the second season of Andor due to scheduling conflicts. The television series explores the formative years leading up to Rogue One and A New Hope. Tony Gilroy created the Disney+ project, which stars Diego Luna as Cassian Andor.\n\nDid Benjamin Bratt deliver a better performance than Jimmy Smits in the role?\n\n#Andor #StarWars #DisneyPlus",
-    "source": "Wikipedia",
-    "source_url": "https://en.wikipedia.org/wiki/Andor",
-    "original_title": "Throwback fan trivia about Andor: how the film shaped later superhero or sci-fi movies. Pick ONE specific fact from the text. Do not present it as breaking news.",
-    "kind": "card",
-    "key": "evergreen:andor-tv-series:how-the-film-shaped-later-superhero-or-sci-fi-movies",
-    "type": "evergreen",
-    "photo_queries": [
-      "Diego Luna",
-      "Star Wars"
-    ]
-  },
-  {
     "headline": "Tom Hiddleston originally auditioned to play Thor",
     "post": "Before landing the role of Loki, Tom Hiddleston originally auditioned to play the crown prince of Asgard himself. Director Kenneth Branagh ultimately decided that the actor's talents would be better harnessed playing the God of Mischief instead. Would you have wanted to see Hiddleston wield Mjölnir, or is he the ultimate MCU villain as Loki?\n\n#TomHiddleston #Thor #MarvelCinematicUniverse",
     "source": "Wikipedia",
@@ -104,6 +63,46 @@
     "type": "evergreen",
     "photo_queries": [
       "Ryan Reynolds"
+    ]
+  },
+  {
+    "headline": "Black Panther made history with Oscar nominations",
+    "post": "Black Panther became the very first superhero film to receive a Best Picture nomination at the Academy Awards. Executive producer Nate Moore also called Shuri the smartest person in the world, even more so than Tony Stark.\n\nWould you rank Shuri or Tony Stark higher in pure genius?\n\n#BlackPanther #MarvelStudios #MCU",
+    "source": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/Black_Panther_%28film%29",
+    "original_title": "Throwback fan trivia about Black Panther (film): how the film shaped later superhero or sci-fi movies. Pick ONE specific fact from the text. Do not present it as breaking news.",
+    "kind": "card",
+    "key": "evergreen:black-panther-film:how-the-film-shaped-later-superhero-or-sci-fi-movies",
+    "type": "evergreen",
+    "photo_queries": [
+      "Black Panther"
+    ]
+  },
+  {
+    "headline": "Henry Cavill and Amy Adams in Batman Begins",
+    "post": "Before portraying Superman, Henry Cavill was among the actors who took interest in playing Bruce Wayne in Batman Begins. Amy Adams also participated by serving as the casting reader for the role of Batman.\n\nFurther updates regarding behind-the-scenes casting trivia will follow.\n\n#BatmanBegins #HenryCavill #AmyAdams",
+    "source": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/Batman_Begins",
+    "original_title": "Throwback fan trivia about Batman Begins: a casting story: who else was considered or how the cast got their roles. Pick ONE specific fact from the text. Do not present it as breaking news.",
+    "kind": "card",
+    "key": "evergreen:batman-begins:a-casting-story-who-else-was-considered-or-how-the-cast-got-their-roles",
+    "type": "evergreen",
+    "photo_queries": [
+      "Christopher Nolan",
+      "Christian Bale"
+    ]
+  },
+  {
+    "headline": "Joss Whedon Wanted Angelina Jolie For Wonder Woman",
+    "post": "Development for a live-action Wonder Woman movie spent years in development hell before the 2017 hit finally arrived. During Joss Whedon's time writing the screenplay, he reportedly wanted Angelina Jolie to star in the lead role.\n\nGal Gadot ultimately brought the iconic DC Comics hero to life under the direction of Patty Jenkins. The blockbuster grossed over $824 million worldwide.\n\nWould you have wanted to see Angelina Jolie take on the Amazon warrior role, or was Gal Gadot the perfect choice? 🎬\n\n#WonderWoman #GalGadot #DCComics",
+    "source": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/Wonder_Woman_%282017_film%29",
+    "original_title": "Throwback fan trivia about Wonder Woman (2017 film): how the film shaped later superhero or sci-fi movies. Pick ONE specific fact from the text. Do not present it as breaking news.",
+    "kind": "card",
+    "key": "evergreen:wonder-woman-2017-film:how-the-film-shaped-later-superhero-or-sci-fi-movies",
+    "type": "evergreen",
+    "photo_queries": [
+      "Gal Gadot"
     ]
   }
 ]
