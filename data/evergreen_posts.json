@@ -1,18 +1,5 @@
 [
   {
-    "headline": "Tom Hiddleston originally auditioned to play Thor",
-    "post": "Before landing the role of Loki, Tom Hiddleston originally auditioned to play the crown prince of Asgard himself. Director Kenneth Branagh ultimately decided that the actor's talents would be better harnessed playing the God of Mischief instead. Would you have wanted to see Hiddleston wield Mjölnir, or is he the ultimate MCU villain as Loki?\n\n#TomHiddleston #Thor #MarvelCinematicUniverse",
-    "source": "Wikipedia",
-    "source_url": "https://en.wikipedia.org/wiki/Thor_%28film%29",
-    "original_title": "Throwback fan trivia about Thor (film): how the film shaped later superhero or sci-fi movies. Pick ONE specific fact from the text. Do not present it as breaking news.",
-    "kind": "card",
-    "key": "evergreen:thor-film:how-the-film-shaped-later-superhero-or-sci-fi-movies",
-    "type": "evergreen",
-    "photo_queries": [
-      "Chris Hemsworth"
-    ]
-  },
-  {
     "headline": "Alec Baldwin originally cast in Joker",
     "post": "Alec Baldwin was initially cast as Thomas Wayne in Joker, but he dropped out due to scheduling conflicts. 🎭\n\nTodd Phillips and Scott Silver wrote the 2019 psychological thriller with Joaquin Phoenix in mind for the title role of Arthur Fleck.\n\nWould you have wanted to see Alec Baldwin play Thomas Wayne alongside Joaquin Phoenix? 🎬\n\n#Entertainment #Hollywood #PopCulture",
     "source": "Wikipedia",
@@ -103,6 +90,19 @@
     "type": "evergreen",
     "photo_queries": [
       "Gal Gadot"
+    ]
+  },
+  {
+    "headline": "Avengers: Infinity War was filmed back-to-back with Endgame",
+    "post": "Did you know that Avengers: Infinity War was filmed back-to-back with its direct sequel, Avengers: Endgame? Production on the massive superhero film ran from January to July 2017 across Georgia, Scotland, and New York City.\n\nWould you rather have seen Captain America enter the fight earlier or keep his dramatic late arrival? 🎥🍿🦸‍♂️\n\n#AvengersInfinityWar #MarvelStudios #MCU",
+    "source": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/Avengers%3A_Infinity_War",
+    "original_title": "Throwback fan trivia about Avengers: Infinity War: a casting story: who else was considered or how the cast got their roles. Pick ONE specific fact from the text. Do not present it as breaking news.",
+    "kind": "card",
+    "key": "evergreen:avengers-infinity-war:a-casting-story-who-else-was-considered-or-how-the-cast-got-their-roles",
+    "type": "evergreen",
+    "photo_queries": [
+      "Avengers Infinity War"
     ]
   }
 ]
