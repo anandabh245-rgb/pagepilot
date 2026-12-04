@@ -1,32 +1,5 @@
 [
   {
-    "headline": "Alec Baldwin originally cast in Joker",
-    "post": "Alec Baldwin was initially cast as Thomas Wayne in Joker, but he dropped out due to scheduling conflicts. 🎭\n\nTodd Phillips and Scott Silver wrote the 2019 psychological thriller with Joaquin Phoenix in mind for the title role of Arthur Fleck.\n\nWould you have wanted to see Alec Baldwin play Thomas Wayne alongside Joaquin Phoenix? 🎬\n\n#Entertainment #Hollywood #PopCulture",
-    "source": "Wikipedia",
-    "source_url": "https://en.wikipedia.org/wiki/Joker_%282019_film%29",
-    "original_title": "Throwback fan trivia about Joker (2019 film): a casting story: who else was considered or how the cast got their roles. Pick ONE specific fact from the text. Do not present it as breaking news.",
-    "kind": "card",
-    "key": "evergreen:joker-2019-film:a-casting-story-who-else-was-considered-or-how-the-cast-got-their-roles",
-    "type": "evergreen",
-    "photo_queries": [
-      "Joaquin Phoenix"
-    ]
-  },
-  {
-    "headline": "Tom Cruise nearly starred in Iron Man",
-    "post": "Before Robert Downey Jr. landed the iconic title role, Tom Cruise expressed interest in producing and starring in an Iron Man film back in 1998. The project bounced around multiple studios for years, including Universal Pictures, 20th Century Fox, and New Line Cinema, before Marvel Studios reacquired the rights in 2005. Would you have wanted to see the movie with Tom Cruise instead?\n\n#Entertainment #Hollywood #PopCulture",
-    "source": "Wikipedia",
-    "source_url": "https://en.wikipedia.org/wiki/Iron_Man_%282008_film%29",
-    "original_title": "Throwback fan trivia about Iron Man (2008 film): how the film shaped later superhero or sci-fi movies. Pick ONE specific fact from the text. Do not present it as breaking news.",
-    "kind": "card",
-    "key": "evergreen:iron-man-2008-film:how-the-film-shaped-later-superhero-or-sci-fi-movies",
-    "type": "evergreen",
-    "photo_queries": [
-      "Iron Man",
-      "Robert Downey Jr"
-    ]
-  },
-  {
     "headline": "Superman 1978: Clint Eastwood turned down the role",
     "post": "Clint Eastwood reportedly turned down the chance to star in the 1978 superhero classic because he felt the part simply was not for him. Meanwhile, Christopher Reeve beat out over 200 other actors to secure the iconic lead role.\n\nWould you have wanted to see Eastwood wear the red and blue cape, or was Reeve the ultimate choice?\n\n#Superman #DCComics #ThrowbackTrivia",
     "source": "Wikipedia",
@@ -103,6 +76,32 @@
     "type": "evergreen",
     "photo_queries": [
       "Avengers Infinity War"
+    ]
+  },
+  {
+    "headline": "Captain Marvel's cat Goose named after Top Gun",
+    "post": "In Captain Marvel, Carol Danvers's cat was renamed Goose after the Top Gun character Nick Bradshaw instead of its comic book name Chewie.\n\nDid the filmmakers make the right call changing the feline's iconic moniker from the Star Wars reference, or should they have kept the original comic book nod?\n\n#CaptainMarvel #TopGun #MCU",
+    "source": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/Captain_Marvel_%28film%29",
+    "original_title": "Throwback fan trivia about Captain Marvel (film): an interesting behind-the-scenes production fact. Pick ONE specific fact from the text. Do not present it as breaking news.",
+    "kind": "card",
+    "key": "evergreen:captain-marvel-film:an-interesting-behind-the-scenes-production-fact",
+    "type": "evergreen",
+    "photo_queries": [
+      "Brie Larson"
+    ]
+  },
+  {
+    "headline": "Head writer compared Loki to Steve Jobs",
+    "post": "Head writer Michael Waldron compared the God of Mischief to Steve Jobs because both were adopted and loved being in control. ⏱️ Tom Hiddleston returned as an alternate variant of the character who skipped key events from Thor: The Dark World and Thor: Ragnarok.\n\nWould you rather join the Time Variance Authority as an agent or explore the multiverse alongside Sylvie?\n\n#Entertainment #Hollywood #PopCulture",
+    "source": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/Loki_%28TV_series%29",
+    "original_title": "Throwback fan trivia about Loki (TV series): how the film shaped later superhero or sci-fi movies. Pick ONE specific fact from the text. Do not present it as breaking news.",
+    "kind": "card",
+    "key": "evergreen:loki-tv-series:how-the-film-shaped-later-superhero-or-sci-fi-movies",
+    "type": "evergreen",
+    "photo_queries": [
+      "Tom Hiddleston"
     ]
   }
 ]
