@@ -1,18 +1,5 @@
 [
   {
-    "headline": "Fox traded Ego rights for Negasonic Teenage Warhead",
-    "post": "Fox needed permission from Marvel to change Negasonic Teenage Warhead's powers into a literal warhead. Tim Miller secured this after talking with Kevin Feige in exchange for giving Marvel Studios the film rights to Ego the Living Planet for Guardians of the Galaxy Vol. 2. 🤖💥\n\nWould you have traded Ego for that explosive power swap?\n\n#Deadpool #Marvel #XMen",
-    "source": "Wikipedia",
-    "source_url": "https://en.wikipedia.org/wiki/Deadpool_%28film%29",
-    "original_title": "Throwback fan trivia about Deadpool (film): an interesting behind-the-scenes production fact. Pick ONE specific fact from the text. Do not present it as breaking news.",
-    "kind": "card",
-    "key": "evergreen:deadpool-film:an-interesting-behind-the-scenes-production-fact",
-    "type": "evergreen",
-    "photo_queries": [
-      "Ryan Reynolds"
-    ]
-  },
-  {
     "headline": "Black Panther made history with Oscar nominations",
     "post": "Black Panther became the very first superhero film to receive a Best Picture nomination at the Academy Awards. Executive producer Nate Moore also called Shuri the smartest person in the world, even more so than Tony Stark.\n\nWould you rank Shuri or Tony Stark higher in pure genius?\n\n#BlackPanther #MarvelStudios #MCU",
     "source": "Wikipedia",
@@ -102,6 +89,20 @@
     "type": "evergreen",
     "photo_queries": [
       "Incredible Hulk"
+    ]
+  },
+  {
+    "headline": "Carolco and Cameron: early X-Men plans",
+    "post": "Back in the late 1980s, James Cameron was in discussions to direct an X-Men film adaptation with Carolco Pictures. Bob Hoskins was considered for Wolverine and Angela Bassett for Storm during this early development phase.\n\nThat project ultimately fell apart when Carolco went bankrupt and Stan Lee sparked Cameron's interest in a Spider-Man film instead. It took years before 20th Century Fox finally brought the mutants to the big screen in the 2000 movie.\n\nWould you want to see Bob Hoskins play Wolverine in an alternate 1990s version?\n\n#XMen #Marvel #Wolverine",
+    "source": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/X-Men_%28film%29",
+    "original_title": "Throwback fan trivia about X-Men (film): a casting story: who else was considered or how the cast got their roles. Pick ONE specific fact from the text. Do not present it as breaking news.",
+    "kind": "card",
+    "key": "evergreen:x-men-film:a-casting-story-who-else-was-considered-or-how-the-cast-got-their-roles",
+    "type": "evergreen",
+    "photo_queries": [
+      "X-Men",
+      "Hugh Jackman"
     ]
   }
 ]
