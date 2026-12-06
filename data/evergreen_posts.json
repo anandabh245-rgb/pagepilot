@@ -1,18 +1,5 @@
 [
   {
-    "headline": "Black Panther made history with Oscar nominations",
-    "post": "Black Panther became the very first superhero film to receive a Best Picture nomination at the Academy Awards. Executive producer Nate Moore also called Shuri the smartest person in the world, even more so than Tony Stark.\n\nWould you rank Shuri or Tony Stark higher in pure genius?\n\n#BlackPanther #MarvelStudios #MCU",
-    "source": "Wikipedia",
-    "source_url": "https://en.wikipedia.org/wiki/Black_Panther_%28film%29",
-    "original_title": "Throwback fan trivia about Black Panther (film): how the film shaped later superhero or sci-fi movies. Pick ONE specific fact from the text. Do not present it as breaking news.",
-    "kind": "card",
-    "key": "evergreen:black-panther-film:how-the-film-shaped-later-superhero-or-sci-fi-movies",
-    "type": "evergreen",
-    "photo_queries": [
-      "Black Panther"
-    ]
-  },
-  {
     "headline": "Henry Cavill and Amy Adams in Batman Begins",
     "post": "Before portraying Superman, Henry Cavill was among the actors who took interest in playing Bruce Wayne in Batman Begins. Amy Adams also participated by serving as the casting reader for the role of Batman.\n\nFurther updates regarding behind-the-scenes casting trivia will follow.\n\n#BatmanBegins #HenryCavill #AmyAdams",
     "source": "Wikipedia",
@@ -103,6 +90,19 @@
     "photo_queries": [
       "X-Men",
       "Hugh Jackman"
+    ]
+  },
+  {
+    "headline": "Gal Gadot declined Faora role in Man of Steel",
+    "post": "In 2013, Man of Steel launched the DC Extended Universe with Henry Cavill as Superman. Gal Gadot was originally offered the role of Faora-Ul, but she declined because she was pregnant at the time.\n\nThat pregnancy delay later led to her iconic casting as Wonder Woman in the sequel. Would you have preferred to see her as a Kryptonian warrior first?\n\n#Entertainment #Hollywood #PopCulture",
+    "source": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/Man_of_Steel_%28film%29",
+    "original_title": "Throwback fan trivia about Man of Steel (film): how the film shaped later superhero or sci-fi movies. Pick ONE specific fact from the text. Do not present it as breaking news.",
+    "kind": "card",
+    "key": "evergreen:man-of-steel-film:how-the-film-shaped-later-superhero-or-sci-fi-movies",
+    "type": "evergreen",
+    "photo_queries": [
+      "Henry Cavill"
     ]
   }
 ]
