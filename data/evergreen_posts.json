@@ -1,19 +1,5 @@
 [
   {
-    "headline": "Henry Cavill and Amy Adams in Batman Begins",
-    "post": "Before portraying Superman, Henry Cavill was among the actors who took interest in playing Bruce Wayne in Batman Begins. Amy Adams also participated by serving as the casting reader for the role of Batman.\n\nFurther updates regarding behind-the-scenes casting trivia will follow.\n\n#BatmanBegins #HenryCavill #AmyAdams",
-    "source": "Wikipedia",
-    "source_url": "https://en.wikipedia.org/wiki/Batman_Begins",
-    "original_title": "Throwback fan trivia about Batman Begins: a casting story: who else was considered or how the cast got their roles. Pick ONE specific fact from the text. Do not present it as breaking news.",
-    "kind": "card",
-    "key": "evergreen:batman-begins:a-casting-story-who-else-was-considered-or-how-the-cast-got-their-roles",
-    "type": "evergreen",
-    "photo_queries": [
-      "Christopher Nolan",
-      "Christian Bale"
-    ]
-  },
-  {
     "headline": "Joss Whedon Wanted Angelina Jolie For Wonder Woman",
     "post": "Development for a live-action Wonder Woman movie spent years in development hell before the 2017 hit finally arrived. During Joss Whedon's time writing the screenplay, he reportedly wanted Angelina Jolie to star in the lead role.\n\nGal Gadot ultimately brought the iconic DC Comics hero to life under the direction of Patty Jenkins. The blockbuster grossed over $824 million worldwide.\n\nWould you have wanted to see Angelina Jolie take on the Amazon warrior role, or was Gal Gadot the perfect choice? 🎬\n\n#WonderWoman #GalGadot #DCComics",
     "source": "Wikipedia",
@@ -103,6 +89,19 @@
     "type": "evergreen",
     "photo_queries": [
       "Henry Cavill"
+    ]
+  },
+  {
+    "headline": "Fantastic Four: Reed Richards mimics Wolverine",
+    "post": "Reed Richards changes his face to resemble Wolverine in a deleted scene from the 2005 film Fantastic Four. This moment was restored in the extended cut of the movie. Would you want to see Mr. Fantastic copy Wolverine's look on the big screen?\n\n#FantasticFour #Wolverine #Marvel",
+    "source": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/Fantastic_Four_%282005_film%29",
+    "original_title": "Throwback fan trivia about Fantastic Four (2005 film): how the film shaped later superhero or sci-fi movies. Pick ONE specific fact from the text. Do not present it as breaking news.",
+    "kind": "card",
+    "key": "evergreen:fantastic-four-2005-film:how-the-film-shaped-later-superhero-or-sci-fi-movies",
+    "type": "evergreen",
+    "photo_queries": [
+      "Fantastic Four"
     ]
   }
 ]
