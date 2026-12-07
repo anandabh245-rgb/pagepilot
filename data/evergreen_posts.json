@@ -1,18 +1,5 @@
 [
   {
-    "headline": "Joss Whedon Wanted Angelina Jolie For Wonder Woman",
-    "post": "Development for a live-action Wonder Woman movie spent years in development hell before the 2017 hit finally arrived. During Joss Whedon's time writing the screenplay, he reportedly wanted Angelina Jolie to star in the lead role.\n\nGal Gadot ultimately brought the iconic DC Comics hero to life under the direction of Patty Jenkins. The blockbuster grossed over $824 million worldwide.\n\nWould you have wanted to see Angelina Jolie take on the Amazon warrior role, or was Gal Gadot the perfect choice? 🎬\n\n#WonderWoman #GalGadot #DCComics",
-    "source": "Wikipedia",
-    "source_url": "https://en.wikipedia.org/wiki/Wonder_Woman_%282017_film%29",
-    "original_title": "Throwback fan trivia about Wonder Woman (2017 film): how the film shaped later superhero or sci-fi movies. Pick ONE specific fact from the text. Do not present it as breaking news.",
-    "kind": "card",
-    "key": "evergreen:wonder-woman-2017-film:how-the-film-shaped-later-superhero-or-sci-fi-movies",
-    "type": "evergreen",
-    "photo_queries": [
-      "Gal Gadot"
-    ]
-  },
-  {
     "headline": "Avengers: Infinity War was filmed back-to-back with Endgame",
     "post": "Did you know that Avengers: Infinity War was filmed back-to-back with its direct sequel, Avengers: Endgame? Production on the massive superhero film ran from January to July 2017 across Georgia, Scotland, and New York City.\n\nWould you rather have seen Captain America enter the fight earlier or keep his dramatic late arrival? 🎥🍿🦸‍♂️\n\n#AvengersInfinityWar #MarvelStudios #MCU",
     "source": "Wikipedia",
@@ -102,6 +89,19 @@
     "type": "evergreen",
     "photo_queries": [
       "Fantastic Four"
+    ]
+  },
+  {
+    "headline": "Henry Cavill ate 5,000 calories daily for Man of Steel",
+    "post": "Henry Cavill ate nearly 5,000 calories a day and trained for over two hours daily to build muscle for Man of Steel. Zack Snyder directed the 2013 DC Comics reboot written by David S. Goyer and developed with Christopher Nolan. Gal Gadot was offered the role of Faora-Ul, but declined because she was pregnant, which later led to her casting as Wonder Woman.\n\nWould you have wanted to try Henry Cavill's intense daily workout routine, or do you prefer the classic comic book eras?\n\n#ManOfSteel #HenryCavill #Superman",
+    "source": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/Man_of_Steel_%28film%29",
+    "original_title": "Throwback fan trivia about Man of Steel (film): a box office, record or release fact. Pick ONE specific fact from the text. Do not present it as breaking news.",
+    "kind": "card",
+    "key": "evergreen:man-of-steel-film:a-box-office-record-or-release-fact",
+    "type": "evergreen",
+    "photo_queries": [
+      "Henry Cavill"
     ]
   }
 ]
