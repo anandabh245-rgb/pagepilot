@@ -1,18 +1,5 @@
 [
   {
-    "headline": "Avengers: Infinity War was filmed back-to-back with Endgame",
-    "post": "Did you know that Avengers: Infinity War was filmed back-to-back with its direct sequel, Avengers: Endgame? Production on the massive superhero film ran from January to July 2017 across Georgia, Scotland, and New York City.\n\nWould you rather have seen Captain America enter the fight earlier or keep his dramatic late arrival? 🎥🍿🦸‍♂️\n\n#AvengersInfinityWar #MarvelStudios #MCU",
-    "source": "Wikipedia",
-    "source_url": "https://en.wikipedia.org/wiki/Avengers%3A_Infinity_War",
-    "original_title": "Throwback fan trivia about Avengers: Infinity War: a casting story: who else was considered or how the cast got their roles. Pick ONE specific fact from the text. Do not present it as breaking news.",
-    "kind": "card",
-    "key": "evergreen:avengers-infinity-war:a-casting-story-who-else-was-considered-or-how-the-cast-got-their-roles",
-    "type": "evergreen",
-    "photo_queries": [
-      "Avengers Infinity War"
-    ]
-  },
-  {
     "headline": "Captain Marvel's cat Goose named after Top Gun",
     "post": "In Captain Marvel, Carol Danvers's cat was renamed Goose after the Top Gun character Nick Bradshaw instead of its comic book name Chewie.\n\nDid the filmmakers make the right call changing the feline's iconic moniker from the Star Wars reference, or should they have kept the original comic book nod?\n\n#CaptainMarvel #TopGun #MCU",
     "source": "Wikipedia",
@@ -102,6 +89,20 @@
     "type": "evergreen",
     "photo_queries": [
       "Henry Cavill"
+    ]
+  },
+  {
+    "headline": "X-Men film rights bought in 1994",
+    "post": "Did you know that Orion Pictures originally began developing an X-Men movie all the way back in 1984? Orion even considered James Cameron and Kathryn Bigelow for the project before financial troubles stalled the adaptation. \n\nBefore the 2000 blockbuster finally hit theaters, various writers worked on early drafts. One discarded script even blamed Magneto for the Chernobyl disaster! \n\nWould you have wanted to see James Cameron direct a gritty 1980s X-Men movie? \n\n#XMen #Marvel #ThrowbackTrivia",
+    "source": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/X-Men_%28film%29",
+    "original_title": "Throwback fan trivia about X-Men (film): how the film shaped later superhero or sci-fi movies. Pick ONE specific fact from the text. Do not present it as breaking news.",
+    "kind": "card",
+    "key": "evergreen:x-men-film:how-the-film-shaped-later-superhero-or-sci-fi-movies",
+    "type": "evergreen",
+    "photo_queries": [
+      "X-Men",
+      "Hugh Jackman"
     ]
   }
 ]
