@@ -1,31 +1,5 @@
 [
   {
-    "headline": "Captain Marvel's cat Goose named after Top Gun",
-    "post": "In Captain Marvel, Carol Danvers's cat was renamed Goose after the Top Gun character Nick Bradshaw instead of its comic book name Chewie.\n\nDid the filmmakers make the right call changing the feline's iconic moniker from the Star Wars reference, or should they have kept the original comic book nod?\n\n#CaptainMarvel #TopGun #MCU",
-    "source": "Wikipedia",
-    "source_url": "https://en.wikipedia.org/wiki/Captain_Marvel_%28film%29",
-    "original_title": "Throwback fan trivia about Captain Marvel (film): an interesting behind-the-scenes production fact. Pick ONE specific fact from the text. Do not present it as breaking news.",
-    "kind": "card",
-    "key": "evergreen:captain-marvel-film:an-interesting-behind-the-scenes-production-fact",
-    "type": "evergreen",
-    "photo_queries": [
-      "Brie Larson"
-    ]
-  },
-  {
-    "headline": "Head writer compared Loki to Steve Jobs",
-    "post": "Head writer Michael Waldron compared the God of Mischief to Steve Jobs because both were adopted and loved being in control. ⏱️ Tom Hiddleston returned as an alternate variant of the character who skipped key events from Thor: The Dark World and Thor: Ragnarok.\n\nWould you rather join the Time Variance Authority as an agent or explore the multiverse alongside Sylvie?\n\n#Entertainment #Hollywood #PopCulture",
-    "source": "Wikipedia",
-    "source_url": "https://en.wikipedia.org/wiki/Loki_%28TV_series%29",
-    "original_title": "Throwback fan trivia about Loki (TV series): how the film shaped later superhero or sci-fi movies. Pick ONE specific fact from the text. Do not present it as breaking news.",
-    "kind": "card",
-    "key": "evergreen:loki-tv-series:how-the-film-shaped-later-superhero-or-sci-fi-movies",
-    "type": "evergreen",
-    "photo_queries": [
-      "Tom Hiddleston"
-    ]
-  },
-  {
     "headline": "Mark Ruffalo was director's original choice",
     "post": "Louis Leterrier originally wanted Mark Ruffalo to play Bruce Banner in The Incredible Hulk. Edward Norton eventually won the role and rewrote the screenplay to position the project as a reboot. David Duchovny was also a front-runner before Norton joined the film.\n\nDid Leterrier make the right call casting Norton first, or should Ruffalo have started with this 2008 movie?\n\n#TheIncredibleHulk #MarvelStudios #BruceBanner",
     "source": "Wikipedia",
@@ -103,6 +77,33 @@
     "photo_queries": [
       "X-Men",
       "Hugh Jackman"
+    ]
+  },
+  {
+    "headline": "Cannon Group once mistook Spider-Man for a werewolf",
+    "post": "Long before Sam Raimi brought Peter Parker to the big screen, the studio behind the film rights briefly mistook the web-slinger for a werewolf-like character. Early development in the 1980s even explored a bizarre horror route turning the hero into a human tarantula.\n\nWould you have watched this alternate monster version, or are you glad we got the classic Marvel trilogy instead?\n\n#SpiderMan #Marvel #Throwback",
+    "source": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/Spider-Man_%282002_film%29",
+    "original_title": "Throwback fan trivia about Spider-Man (2002 film): a casting story: who else was considered or how the cast got their roles. Pick ONE specific fact from the text. Do not present it as breaking news.",
+    "kind": "card",
+    "key": "evergreen:spider-man-2002-film:a-casting-story-who-else-was-considered-or-how-the-cast-got-their-roles",
+    "type": "evergreen",
+    "photo_queries": [
+      "Spider-Man",
+      "Tobey Maguire"
+    ]
+  },
+  {
+    "headline": "Emily Blunt was nearly cast as Black Widow",
+    "post": "Marvel Studios once entered early talks with Emily Blunt to play Natasha Romanoff in Iron Man 2. She was ultimately unable to take the role due to a previous commitment to star in Gulliver's Travels. Scarlett Johansson then signed on to star in the Marvel Cinematic Universe film.\n\nWould you have wanted to see Emily Blunt or Scarlett Johansson play the Avenger? 🎬🍿\n\n#BlackWidow #Marvel #MCU",
+    "source": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/Black_Widow_%282021_film%29",
+    "original_title": "Throwback fan trivia about Black Widow (2021 film): a casting story: who else was considered or how the cast got their roles. Pick ONE specific fact from the text. Do not present it as breaking news.",
+    "kind": "card",
+    "key": "evergreen:black-widow-2021-film:a-casting-story-who-else-was-considered-or-how-the-cast-got-their-roles",
+    "type": "evergreen",
+    "photo_queries": [
+      "Scarlett Johansson"
     ]
   }
 ]
