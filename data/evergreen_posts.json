@@ -1,18 +1,5 @@
 [
   {
-    "headline": "Mark Ruffalo was director's original choice",
-    "post": "Louis Leterrier originally wanted Mark Ruffalo to play Bruce Banner in The Incredible Hulk. Edward Norton eventually won the role and rewrote the screenplay to position the project as a reboot. David Duchovny was also a front-runner before Norton joined the film.\n\nDid Leterrier make the right call casting Norton first, or should Ruffalo have started with this 2008 movie?\n\n#TheIncredibleHulk #MarvelStudios #BruceBanner",
-    "source": "Wikipedia",
-    "source_url": "https://en.wikipedia.org/wiki/The_Incredible_Hulk_%28film%29",
-    "original_title": "Throwback fan trivia about The Incredible Hulk (film): how the film shaped later superhero or sci-fi movies. Pick ONE specific fact from the text. Do not present it as breaking news.",
-    "kind": "card",
-    "key": "evergreen:the-incredible-hulk-film:how-the-film-shaped-later-superhero-or-sci-fi-movies",
-    "type": "evergreen",
-    "photo_queries": [
-      "Incredible Hulk"
-    ]
-  },
-  {
     "headline": "Carolco and Cameron: early X-Men plans",
     "post": "Back in the late 1980s, James Cameron was in discussions to direct an X-Men film adaptation with Carolco Pictures. Bob Hoskins was considered for Wolverine and Angela Bassett for Storm during this early development phase.\n\nThat project ultimately fell apart when Carolco went bankrupt and Stan Lee sparked Cameron's interest in a Spider-Man film instead. It took years before 20th Century Fox finally brought the mutants to the big screen in the 2000 movie.\n\nWould you want to see Bob Hoskins play Wolverine in an alternate 1990s version?\n\n#XMen #Marvel #Wolverine",
     "source": "Wikipedia",
@@ -104,6 +91,20 @@
     "type": "evergreen",
     "photo_queries": [
       "Scarlett Johansson"
+    ]
+  },
+  {
+    "headline": "The Empire Strikes Back budget rose to $30.5 million",
+    "post": "The Empire Strikes Back faced production difficulties that included actor injuries, illnesses, fires, and problems securing additional financing as costs rose. Initially budgeted at $8 million, costs had risen to $30.5 million by the project's conclusion.\n\nDid the production struggle more with rising costs or on-set injuries?\n\n#StarWars #TheEmpireStrikesBack #Movies",
+    "source": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/The_Empire_Strikes_Back",
+    "original_title": "Throwback fan trivia about The Empire Strikes Back: an interesting behind-the-scenes production fact. Pick ONE specific fact from the text. Do not present it as breaking news.",
+    "kind": "card",
+    "key": "evergreen:the-empire-strikes-back:an-interesting-behind-the-scenes-production-fact",
+    "type": "evergreen",
+    "photo_queries": [
+      "Star Wars",
+      "Harrison Ford"
     ]
   }
 ]
