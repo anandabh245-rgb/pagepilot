@@ -1,19 +1,5 @@
 [
   {
-    "headline": "Carolco and Cameron: early X-Men plans",
-    "post": "Back in the late 1980s, James Cameron was in discussions to direct an X-Men film adaptation with Carolco Pictures. Bob Hoskins was considered for Wolverine and Angela Bassett for Storm during this early development phase.\n\nThat project ultimately fell apart when Carolco went bankrupt and Stan Lee sparked Cameron's interest in a Spider-Man film instead. It took years before 20th Century Fox finally brought the mutants to the big screen in the 2000 movie.\n\nWould you want to see Bob Hoskins play Wolverine in an alternate 1990s version?\n\n#XMen #Marvel #Wolverine",
-    "source": "Wikipedia",
-    "source_url": "https://en.wikipedia.org/wiki/X-Men_%28film%29",
-    "original_title": "Throwback fan trivia about X-Men (film): a casting story: who else was considered or how the cast got their roles. Pick ONE specific fact from the text. Do not present it as breaking news.",
-    "kind": "card",
-    "key": "evergreen:x-men-film:a-casting-story-who-else-was-considered-or-how-the-cast-got-their-roles",
-    "type": "evergreen",
-    "photo_queries": [
-      "X-Men",
-      "Hugh Jackman"
-    ]
-  },
-  {
     "headline": "Gal Gadot declined Faora role in Man of Steel",
     "post": "In 2013, Man of Steel launched the DC Extended Universe with Henry Cavill as Superman. Gal Gadot was originally offered the role of Faora-Ul, but she declined because she was pregnant at the time.\n\nThat pregnancy delay later led to her iconic casting as Wonder Woman in the sequel. Would you have preferred to see her as a Kryptonian warrior first?\n\n#Entertainment #Hollywood #PopCulture",
     "source": "Wikipedia",
@@ -105,6 +91,19 @@
     "photo_queries": [
       "Star Wars",
       "Harrison Ford"
+    ]
+  },
+  {
+    "headline": "Tom Hiddleston originally auditioned to play Thor",
+    "post": "Did you know Tom Hiddleston originally auditioned to play the God of Thunder before director Kenneth Branagh decided his talents were better suited for Loki? The casting process took surprising turns across the Marvel Cinematic Universe before hitting the big screen.\n\nWould you have wanted to see Hiddleston wield Mjölnir instead of playing the God of Mischief?\n\n#TomHiddleston #Thor #Marvel",
+    "source": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/Thor_%28film%29",
+    "original_title": "Throwback fan trivia about Thor (film): a casting story: who else was considered or how the cast got their roles. Pick ONE specific fact from the text. Do not present it as breaking news.",
+    "kind": "card",
+    "key": "evergreen:thor-film:a-casting-story-who-else-was-considered-or-how-the-cast-got-their-roles",
+    "type": "evergreen",
+    "photo_queries": [
+      "Chris Hemsworth"
     ]
   }
 ]
