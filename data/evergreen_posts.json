@@ -1,31 +1,5 @@
 [
   {
-    "headline": "Gal Gadot declined Faora role in Man of Steel",
-    "post": "In 2013, Man of Steel launched the DC Extended Universe with Henry Cavill as Superman. Gal Gadot was originally offered the role of Faora-Ul, but she declined because she was pregnant at the time.\n\nThat pregnancy delay later led to her iconic casting as Wonder Woman in the sequel. Would you have preferred to see her as a Kryptonian warrior first?\n\n#Entertainment #Hollywood #PopCulture",
-    "source": "Wikipedia",
-    "source_url": "https://en.wikipedia.org/wiki/Man_of_Steel_%28film%29",
-    "original_title": "Throwback fan trivia about Man of Steel (film): how the film shaped later superhero or sci-fi movies. Pick ONE specific fact from the text. Do not present it as breaking news.",
-    "kind": "card",
-    "key": "evergreen:man-of-steel-film:how-the-film-shaped-later-superhero-or-sci-fi-movies",
-    "type": "evergreen",
-    "photo_queries": [
-      "Henry Cavill"
-    ]
-  },
-  {
-    "headline": "Fantastic Four: Reed Richards mimics Wolverine",
-    "post": "Reed Richards changes his face to resemble Wolverine in a deleted scene from the 2005 film Fantastic Four. This moment was restored in the extended cut of the movie. Would you want to see Mr. Fantastic copy Wolverine's look on the big screen?\n\n#FantasticFour #Wolverine #Marvel",
-    "source": "Wikipedia",
-    "source_url": "https://en.wikipedia.org/wiki/Fantastic_Four_%282005_film%29",
-    "original_title": "Throwback fan trivia about Fantastic Four (2005 film): how the film shaped later superhero or sci-fi movies. Pick ONE specific fact from the text. Do not present it as breaking news.",
-    "kind": "card",
-    "key": "evergreen:fantastic-four-2005-film:how-the-film-shaped-later-superhero-or-sci-fi-movies",
-    "type": "evergreen",
-    "photo_queries": [
-      "Fantastic Four"
-    ]
-  },
-  {
     "headline": "Henry Cavill ate 5,000 calories daily for Man of Steel",
     "post": "Henry Cavill ate nearly 5,000 calories a day and trained for over two hours daily to build muscle for Man of Steel. Zack Snyder directed the 2013 DC Comics reboot written by David S. Goyer and developed with Christopher Nolan. Gal Gadot was offered the role of Faora-Ul, but declined because she was pregnant, which later led to her casting as Wonder Woman.\n\nWould you have wanted to try Henry Cavill's intense daily workout routine, or do you prefer the classic comic book eras?\n\n#ManOfSteel #HenryCavill #Superman",
     "source": "Wikipedia",
@@ -101,6 +75,32 @@
     "original_title": "Throwback fan trivia about Thor (film): a casting story: who else was considered or how the cast got their roles. Pick ONE specific fact from the text. Do not present it as breaking news.",
     "kind": "card",
     "key": "evergreen:thor-film:a-casting-story-who-else-was-considered-or-how-the-cast-got-their-roles",
+    "type": "evergreen",
+    "photo_queries": [
+      "Chris Hemsworth"
+    ]
+  },
+  {
+    "headline": "Chris Evans declined the Captain America role three times",
+    "post": "Chris Evans actually turned down the iconic role of Steve Rogers three times before finally signing a six-picture deal with Marvel. He admitted that his early decision-making process was entirely driven by fear before he changed his mind.\n\nCan you imagine the MCU today with a completely different actor wearing the shield?\n\n#Entertainment #Hollywood #PopCulture",
+    "source": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/Captain_America%3A_The_First_Avenger",
+    "original_title": "Throwback fan trivia about Captain America: The First Avenger: a box office, record or release fact. Pick ONE specific fact from the text. Do not present it as breaking news.",
+    "kind": "card",
+    "key": "evergreen:captain-america-the-first-avenger:a-box-office-record-or-release-fact",
+    "type": "evergreen",
+    "photo_queries": [
+      "Chris Evans"
+    ]
+  },
+  {
+    "headline": "Tom Hiddleston originally auditioned to play Thor",
+    "post": "Tom Hiddleston originally auditioned to play Thor before director Kenneth Branagh decided his talents fit Loki much better. Before filming began, Hiddleston maintained a strict diet to give the villain a lean and hungry appearance. Would you prefer to see Hiddleston wield Mjölnir, or do you love his iconic take on the God of Mischief?\n\n#Marvel #TomHiddleston #Thor",
+    "source": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/Thor_%28film%29",
+    "original_title": "Throwback fan trivia about Thor (film): a box office, record or release fact. Pick ONE specific fact from the text. Do not present it as breaking news.",
+    "kind": "card",
+    "key": "evergreen:thor-film:a-box-office-record-or-release-fact",
     "type": "evergreen",
     "photo_queries": [
       "Chris Hemsworth"
