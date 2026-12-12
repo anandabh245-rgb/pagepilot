@@ -1,32 +1,5 @@
 [
   {
-    "headline": "Henry Cavill ate 5,000 calories daily for Man of Steel",
-    "post": "Henry Cavill ate nearly 5,000 calories a day and trained for over two hours daily to build muscle for Man of Steel. Zack Snyder directed the 2013 DC Comics reboot written by David S. Goyer and developed with Christopher Nolan. Gal Gadot was offered the role of Faora-Ul, but declined because she was pregnant, which later led to her casting as Wonder Woman.\n\nWould you have wanted to try Henry Cavill's intense daily workout routine, or do you prefer the classic comic book eras?\n\n#ManOfSteel #HenryCavill #Superman",
-    "source": "Wikipedia",
-    "source_url": "https://en.wikipedia.org/wiki/Man_of_Steel_%28film%29",
-    "original_title": "Throwback fan trivia about Man of Steel (film): a box office, record or release fact. Pick ONE specific fact from the text. Do not present it as breaking news.",
-    "kind": "card",
-    "key": "evergreen:man-of-steel-film:a-box-office-record-or-release-fact",
-    "type": "evergreen",
-    "photo_queries": [
-      "Henry Cavill"
-    ]
-  },
-  {
-    "headline": "X-Men film rights bought in 1994",
-    "post": "Did you know that Orion Pictures originally began developing an X-Men movie all the way back in 1984? Orion even considered James Cameron and Kathryn Bigelow for the project before financial troubles stalled the adaptation. \n\nBefore the 2000 blockbuster finally hit theaters, various writers worked on early drafts. One discarded script even blamed Magneto for the Chernobyl disaster! \n\nWould you have wanted to see James Cameron direct a gritty 1980s X-Men movie? \n\n#XMen #Marvel #ThrowbackTrivia",
-    "source": "Wikipedia",
-    "source_url": "https://en.wikipedia.org/wiki/X-Men_%28film%29",
-    "original_title": "Throwback fan trivia about X-Men (film): how the film shaped later superhero or sci-fi movies. Pick ONE specific fact from the text. Do not present it as breaking news.",
-    "kind": "card",
-    "key": "evergreen:x-men-film:how-the-film-shaped-later-superhero-or-sci-fi-movies",
-    "type": "evergreen",
-    "photo_queries": [
-      "X-Men",
-      "Hugh Jackman"
-    ]
-  },
-  {
     "headline": "Cannon Group once mistook Spider-Man for a werewolf",
     "post": "Long before Sam Raimi brought Peter Parker to the big screen, the studio behind the film rights briefly mistook the web-slinger for a werewolf-like character. Early development in the 1980s even explored a bizarre horror route turning the hero into a human tarantula.\n\nWould you have watched this alternate monster version, or are you glad we got the classic Marvel trilogy instead?\n\n#SpiderMan #Marvel #Throwback",
     "source": "Wikipedia",
@@ -104,6 +77,32 @@
     "type": "evergreen",
     "photo_queries": [
       "Chris Hemsworth"
+    ]
+  },
+  {
+    "headline": "Library of Congress selects The Avengers for preservation",
+    "post": "The Library of Congress selected Marvel's The Avengers for preservation in the United States National Film Registry. The 2012 film was recognized for being culturally, historically, or aesthetically significant. 🎬\n\nDid Robert Downey Jr. deserve to lead the opening sequence, or did the ensemble approach work better? \n\n#TheAvengers #MarvelStudios #MCU",
+    "source": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/The_Avengers_%282012_film%29",
+    "original_title": "Throwback fan trivia about The Avengers (2012 film): an interesting behind-the-scenes production fact. Pick ONE specific fact from the text. Do not present it as breaking news.",
+    "kind": "card",
+    "key": "evergreen:the-avengers-2012-film:an-interesting-behind-the-scenes-production-fact",
+    "type": "evergreen",
+    "photo_queries": [
+      "The Avengers"
+    ]
+  },
+  {
+    "headline": "Clint Eastwood and Muhammad Ali considered for Superman",
+    "post": "DC Comics approved a surprising list of actors to consider for the lead role in the 1978 Superman film, including Clint Eastwood and Muhammad Ali. Several major directors were also in negotiations for the project before Richard Donner was ultimately hired to direct. Would you have wanted to see Clint Eastwood or Christopher Reeve wear the cape?\n\n#Superman #DCComics #ChristopherReeve",
+    "source": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/Superman_%281978_film%29",
+    "original_title": "Throwback fan trivia about Superman (1978 film): a casting story: who else was considered or how the cast got their roles. Pick ONE specific fact from the text. Do not present it as breaking news.",
+    "kind": "card",
+    "key": "evergreen:superman-1978-film:a-casting-story-who-else-was-considered-or-how-the-cast-got-their-roles",
+    "type": "evergreen",
+    "photo_queries": [
+      "Christopher Reeve"
     ]
   }
 ]
