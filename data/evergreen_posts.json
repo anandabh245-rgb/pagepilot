@@ -1,19 +1,5 @@
 [
   {
-    "headline": "The Empire Strikes Back budget rose to $30.5 million",
-    "post": "The Empire Strikes Back faced production difficulties that included actor injuries, illnesses, fires, and problems securing additional financing as costs rose. Initially budgeted at $8 million, costs had risen to $30.5 million by the project's conclusion.\n\nDid the production struggle more with rising costs or on-set injuries?\n\n#StarWars #TheEmpireStrikesBack #Movies",
-    "source": "Wikipedia",
-    "source_url": "https://en.wikipedia.org/wiki/The_Empire_Strikes_Back",
-    "original_title": "Throwback fan trivia about The Empire Strikes Back: an interesting behind-the-scenes production fact. Pick ONE specific fact from the text. Do not present it as breaking news.",
-    "kind": "card",
-    "key": "evergreen:the-empire-strikes-back:an-interesting-behind-the-scenes-production-fact",
-    "type": "evergreen",
-    "photo_queries": [
-      "Star Wars",
-      "Harrison Ford"
-    ]
-  },
-  {
     "headline": "Tom Hiddleston originally auditioned to play Thor",
     "post": "Did you know Tom Hiddleston originally auditioned to play the God of Thunder before director Kenneth Branagh decided his talents were better suited for Loki? The casting process took surprising turns across the Marvel Cinematic Universe before hitting the big screen.\n\nWould you have wanted to see Hiddleston wield Mjölnir instead of playing the God of Mischief?\n\n#TomHiddleston #Thor #Marvel",
     "source": "Wikipedia",
@@ -102,6 +88,20 @@
     "type": "evergreen",
     "photo_queries": [
       "Gal Gadot"
+    ]
+  },
+  {
+    "headline": "Tom Cruise was once interested in Iron Man",
+    "post": "Back in September 1998, Tom Cruise expressed interest in producing and starring in an Iron Man film. He later declined the role because he was not comfortable taking it.\n\nWould you want to see Tom Cruise wear the armor, or is Robert Downey Jr. the only Tony Stark you can picture? 🎬\n\n#IronMan #TomCruise #MarvelCinematicUniverse",
+    "source": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/Iron_Man_%282008_film%29",
+    "original_title": "Throwback fan trivia about Iron Man (2008 film): an interesting behind-the-scenes production fact. Pick ONE specific fact from the text. Do not present it as breaking news.",
+    "kind": "card",
+    "key": "evergreen:iron-man-2008-film:an-interesting-behind-the-scenes-production-fact",
+    "type": "evergreen",
+    "photo_queries": [
+      "Iron Man",
+      "Robert Downey Jr"
     ]
   }
 ]
