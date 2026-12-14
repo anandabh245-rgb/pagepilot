@@ -1,32 +1,6 @@
 [
   {
     "headline": "Tom Hiddleston originally auditioned to play Thor",
-    "post": "Did you know Tom Hiddleston originally auditioned to play the God of Thunder before director Kenneth Branagh decided his talents were better suited for Loki? The casting process took surprising turns across the Marvel Cinematic Universe before hitting the big screen.\n\nWould you have wanted to see Hiddleston wield Mjölnir instead of playing the God of Mischief?\n\n#TomHiddleston #Thor #Marvel",
-    "source": "Wikipedia",
-    "source_url": "https://en.wikipedia.org/wiki/Thor_%28film%29",
-    "original_title": "Throwback fan trivia about Thor (film): a casting story: who else was considered or how the cast got their roles. Pick ONE specific fact from the text. Do not present it as breaking news.",
-    "kind": "card",
-    "key": "evergreen:thor-film:a-casting-story-who-else-was-considered-or-how-the-cast-got-their-roles",
-    "type": "evergreen",
-    "photo_queries": [
-      "Chris Hemsworth"
-    ]
-  },
-  {
-    "headline": "Chris Evans declined the Captain America role three times",
-    "post": "Chris Evans actually turned down the iconic role of Steve Rogers three times before finally signing a six-picture deal with Marvel. He admitted that his early decision-making process was entirely driven by fear before he changed his mind.\n\nCan you imagine the MCU today with a completely different actor wearing the shield?\n\n#Entertainment #Hollywood #PopCulture",
-    "source": "Wikipedia",
-    "source_url": "https://en.wikipedia.org/wiki/Captain_America%3A_The_First_Avenger",
-    "original_title": "Throwback fan trivia about Captain America: The First Avenger: a box office, record or release fact. Pick ONE specific fact from the text. Do not present it as breaking news.",
-    "kind": "card",
-    "key": "evergreen:captain-america-the-first-avenger:a-box-office-record-or-release-fact",
-    "type": "evergreen",
-    "photo_queries": [
-      "Chris Evans"
-    ]
-  },
-  {
-    "headline": "Tom Hiddleston originally auditioned to play Thor",
     "post": "Tom Hiddleston originally auditioned to play Thor before director Kenneth Branagh decided his talents fit Loki much better. Before filming began, Hiddleston maintained a strict diet to give the villain a lean and hungry appearance. Would you prefer to see Hiddleston wield Mjölnir, or do you love his iconic take on the God of Mischief?\n\n#Marvel #TomHiddleston #Thor",
     "source": "Wikipedia",
     "source_url": "https://en.wikipedia.org/wiki/Thor_%28film%29",
@@ -102,6 +76,32 @@
     "photo_queries": [
       "Iron Man",
       "Robert Downey Jr"
+    ]
+  },
+  {
+    "headline": "Robert Downey Jr. received the only full Endgame script",
+    "post": "Did you know Robert Downey Jr. was the only cast member to receive the entire screenplay for Avengers: Endgame? Directors Joe and Anthony Russo worked closely with him to shape Tony Stark's heroic final arc. \n\nWhat was your favorite moment from Stark's journey in the MCU?\n\n#AvengersEndgame #MarvelStudios #RobertDowneyJr",
+    "source": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/Avengers%3A_Endgame",
+    "original_title": "Throwback fan trivia about Avengers: Endgame: an interesting behind-the-scenes production fact. Pick ONE specific fact from the text. Do not present it as breaking news.",
+    "kind": "card",
+    "key": "evergreen:avengers-endgame:an-interesting-behind-the-scenes-production-fact",
+    "type": "evergreen",
+    "photo_queries": [
+      "Avengers Endgame"
+    ]
+  },
+  {
+    "headline": "Fox traded Ego rights for Negasonic powers",
+    "post": "The 2016 superhero film Deadpool achieved massive commercial success by earning $782.6 million against a modest budget. The filmmakers secured permission from Marvel to change the mutant character Negasonic Teenage Warhead's powers into a literal warhead. This happened after 20th Century Fox traded the film rights for Ego the Living Planet to Marvel Studios.\n\nDid you prefer the character's updated powers in the movie or her original comic book abilities?\n\n#Deadpool #XMen #Marvel",
+    "source": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/Deadpool_%28film%29",
+    "original_title": "Throwback fan trivia about Deadpool (film): a box office, record or release fact. Pick ONE specific fact from the text. Do not present it as breaking news.",
+    "kind": "card",
+    "key": "evergreen:deadpool-film:a-box-office-record-or-release-fact",
+    "type": "evergreen",
+    "photo_queries": [
+      "Ryan Reynolds"
     ]
   }
 ]
