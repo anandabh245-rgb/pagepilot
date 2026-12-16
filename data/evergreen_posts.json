@@ -1,18 +1,5 @@
 [
   {
-    "headline": "Clint Eastwood and Muhammad Ali considered for Superman",
-    "post": "DC Comics approved a surprising list of actors to consider for the lead role in the 1978 Superman film, including Clint Eastwood and Muhammad Ali. Several major directors were also in negotiations for the project before Richard Donner was ultimately hired to direct. Would you have wanted to see Clint Eastwood or Christopher Reeve wear the cape?\n\n#Superman #DCComics #ChristopherReeve",
-    "source": "Wikipedia",
-    "source_url": "https://en.wikipedia.org/wiki/Superman_%281978_film%29",
-    "original_title": "Throwback fan trivia about Superman (1978 film): a casting story: who else was considered or how the cast got their roles. Pick ONE specific fact from the text. Do not present it as breaking news.",
-    "kind": "card",
-    "key": "evergreen:superman-1978-film:a-casting-story-who-else-was-considered-or-how-the-cast-got-their-roles",
-    "type": "evergreen",
-    "photo_queries": [
-      "Christopher Reeve"
-    ]
-  },
-  {
     "headline": "Captain Marvel's cat Goose honors Top Gun",
     "post": "Carol Danvers's comic book cat Chewie was renamed Goose for the 2019 film after the Top Gun character Nick \"Goose\" Bradshaw. The name was changed because Star Wars is a contemporary franchise and not specific to Danvers, unlike the pilot-themed reference.\n\nDid you prefer Goose or the original comic book name?\n\n#CaptainMarvel #MarvelStudios #TopGun",
     "source": "Wikipedia",
@@ -102,6 +89,20 @@
     "type": "evergreen",
     "photo_queries": [
       "Avengers Infinity War"
+    ]
+  },
+  {
+    "headline": "Chris Hemsworth grew bored of playing Thor",
+    "post": "Chris Hemsworth actually felt a bit bored of playing the God of Thunder after four previous films. He wanted to take some risks, which led to a brand new look with shorter hair and a destroyed hammer. Taika Waititi even wanted to lean into the star's comedic skills for the movie.\n\nWould you rather see Thor keep his classic long hair or stick with the short Ragnarok style?\n\n#ThorRagnarok #ChrisHemsworth #Marvel",
+    "source": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/Thor%3A_Ragnarok",
+    "original_title": "Throwback fan trivia about Thor: Ragnarok: how the film shaped later superhero or sci-fi movies. Pick ONE specific fact from the text. Do not present it as breaking news.",
+    "kind": "card",
+    "key": "evergreen:thor-ragnarok:how-the-film-shaped-later-superhero-or-sci-fi-movies",
+    "type": "evergreen",
+    "photo_queries": [
+      "Taika Waititi",
+      "Chris Hemsworth"
     ]
   }
 ]
