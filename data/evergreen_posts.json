@@ -1,18 +1,5 @@
 [
   {
-    "headline": "Lucy Lawless was considered for Wonder Woman",
-    "post": "Development for a live-action Wonder Woman movie began way back in 1996. During the lengthy casting process, Lucy Lawless was reportedly under consideration to play the iconic DC hero. \n\nWould you have liked to see the Xena star wield the lasso of truth on the big screen? 🎬\n\n#WonderWoman #DCComics #ThrowbackTrivia",
-    "source": "Wikipedia",
-    "source_url": "https://en.wikipedia.org/wiki/Wonder_Woman_%282017_film%29",
-    "original_title": "Throwback fan trivia about Wonder Woman (2017 film): a casting story: who else was considered or how the cast got their roles. Pick ONE specific fact from the text. Do not present it as breaking news.",
-    "kind": "card",
-    "key": "evergreen:wonder-woman-2017-film:a-casting-story-who-else-was-considered-or-how-the-cast-got-their-roles",
-    "type": "evergreen",
-    "photo_queries": [
-      "Gal Gadot"
-    ]
-  },
-  {
     "headline": "Tom Cruise was once interested in Iron Man",
     "post": "Back in September 1998, Tom Cruise expressed interest in producing and starring in an Iron Man film. He later declined the role because he was not comfortable taking it.\n\nWould you want to see Tom Cruise wear the armor, or is Robert Downey Jr. the only Tony Stark you can picture? 🎬\n\n#IronMan #TomCruise #MarvelCinematicUniverse",
     "source": "Wikipedia",
@@ -104,6 +91,19 @@
     "photo_queries": [
       "Star Wars",
       "George Lucas"
+    ]
+  },
+  {
+    "headline": "Edward Norton rewrote The Incredible Hulk script",
+    "post": "Edward Norton rewrote the script for The Incredible Hulk after joining the film in April 2007. Director Louis Leterrier originally wanted Mark Ruffalo to play Bruce Banner for the 2008 movie. Would you prefer to see Edward Norton or Mark Ruffalo continue in the role?\n\n#TheIncredibleHulk #EdwardNorton #Marvel",
+    "source": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/The_Incredible_Hulk_%28film%29",
+    "original_title": "Throwback fan trivia about The Incredible Hulk (film): a box office, record or release fact. Pick ONE specific fact from the text. Do not present it as breaking news.",
+    "kind": "card",
+    "key": "evergreen:the-incredible-hulk-film:a-box-office-record-or-release-fact",
+    "type": "evergreen",
+    "photo_queries": [
+      "Incredible Hulk"
     ]
   }
 ]
