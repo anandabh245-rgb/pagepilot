@@ -1,18 +1,5 @@
 [
   {
-    "headline": "Captain Marvel's cat Goose honors Top Gun",
-    "post": "Carol Danvers's comic book cat Chewie was renamed Goose for the 2019 film after the Top Gun character Nick \"Goose\" Bradshaw. The name was changed because Star Wars is a contemporary franchise and not specific to Danvers, unlike the pilot-themed reference.\n\nDid you prefer Goose or the original comic book name?\n\n#CaptainMarvel #MarvelStudios #TopGun",
-    "source": "Wikipedia",
-    "source_url": "https://en.wikipedia.org/wiki/Captain_Marvel_%28film%29",
-    "original_title": "Throwback fan trivia about Captain Marvel (film): how the film shaped later superhero or sci-fi movies. Pick ONE specific fact from the text. Do not present it as breaking news.",
-    "kind": "card",
-    "key": "evergreen:captain-marvel-film:how-the-film-shaped-later-superhero-or-sci-fi-movies",
-    "type": "evergreen",
-    "photo_queries": [
-      "Brie Larson"
-    ]
-  },
-  {
     "headline": "Lucy Lawless was considered for Wonder Woman",
     "post": "Development for a live-action Wonder Woman movie began way back in 1996. During the lengthy casting process, Lucy Lawless was reportedly under consideration to play the iconic DC hero. \n\nWould you have liked to see the Xena star wield the lasso of truth on the big screen? 🎬\n\n#WonderWoman #DCComics #ThrowbackTrivia",
     "source": "Wikipedia",
@@ -103,6 +90,20 @@
     "photo_queries": [
       "Taika Waititi",
       "Chris Hemsworth"
+    ]
+  },
+  {
+    "headline": "Star Wars: Lucas wrote while losing hair",
+    "post": "George Lucas suffered painful stomach issues and cut off clumps of his hair while struggling through the writing process for Star Wars.\n\nUpdates will follow.\n\n#Entertainment #Hollywood #PopCulture",
+    "source": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_%28film%29",
+    "original_title": "Throwback fan trivia about Star Wars (film): an interesting behind-the-scenes production fact. Pick ONE specific fact from the text. Do not present it as breaking news.",
+    "kind": "card",
+    "key": "evergreen:star-wars-film:an-interesting-behind-the-scenes-production-fact",
+    "type": "evergreen",
+    "photo_queries": [
+      "Star Wars",
+      "George Lucas"
     ]
   }
 ]
