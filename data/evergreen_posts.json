@@ -1,19 +1,5 @@
 [
   {
-    "headline": "Tom Cruise was once interested in Iron Man",
-    "post": "Back in September 1998, Tom Cruise expressed interest in producing and starring in an Iron Man film. He later declined the role because he was not comfortable taking it.\n\nWould you want to see Tom Cruise wear the armor, or is Robert Downey Jr. the only Tony Stark you can picture? 🎬\n\n#IronMan #TomCruise #MarvelCinematicUniverse",
-    "source": "Wikipedia",
-    "source_url": "https://en.wikipedia.org/wiki/Iron_Man_%282008_film%29",
-    "original_title": "Throwback fan trivia about Iron Man (2008 film): an interesting behind-the-scenes production fact. Pick ONE specific fact from the text. Do not present it as breaking news.",
-    "kind": "card",
-    "key": "evergreen:iron-man-2008-film:an-interesting-behind-the-scenes-production-fact",
-    "type": "evergreen",
-    "photo_queries": [
-      "Iron Man",
-      "Robert Downey Jr"
-    ]
-  },
-  {
     "headline": "Robert Downey Jr. received the only full Endgame script",
     "post": "Did you know Robert Downey Jr. was the only cast member to receive the entire screenplay for Avengers: Endgame? Directors Joe and Anthony Russo worked closely with him to shape Tony Stark's heroic final arc. \n\nWhat was your favorite moment from Stark's journey in the MCU?\n\n#AvengersEndgame #MarvelStudios #RobertDowneyJr",
     "source": "Wikipedia",
@@ -104,6 +90,19 @@
     "type": "evergreen",
     "photo_queries": [
       "Incredible Hulk"
+    ]
+  },
+  {
+    "headline": "Logan became the first live-action superhero film nominated for screenwriting",
+    "post": "Hugh Jackman accepted a pay reduction to ensure that the 2017 film Logan would receive an R-rating. The Marvel movie was praised for its action scenes, emotional depth, and James Mangold's direction.\n\nDid you prefer the Western-inspired tone of this film or the multiversal team-ups in Deadpool & Wolverine?\n\n#Logan #HughJackman #Marvel",
+    "source": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/Logan_%28film%29",
+    "original_title": "Throwback fan trivia about Logan (film): how the film shaped later superhero or sci-fi movies. Pick ONE specific fact from the text. Do not present it as breaking news.",
+    "kind": "card",
+    "key": "evergreen:logan-film:how-the-film-shaped-later-superhero-or-sci-fi-movies",
+    "type": "evergreen",
+    "photo_queries": [
+      "Hugh Jackman"
     ]
   }
 ]
