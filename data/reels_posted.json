@@ -2000,5 +2000,11 @@
     "headline": "Adam Scott joins Star Wars Starfighter",
     "type": "news",
     "posted_at": "2026-12-17T14:01:50.913002+00:00"
+  },
+  {
+    "key": "https://comicbook.com/movies/news/doomsday-directors-break-silence-on-negative-reviews-rally-fans-you-didnt-want-safe/",
+    "headline": "Avengers: Doomsday Directors Address Negative Reviews",
+    "type": "doomsday",
+    "posted_at": "2026-12-17T17:01:31.252337+00:00"
   }
 ]
