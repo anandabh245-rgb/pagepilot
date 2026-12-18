@@ -1,18 +1,5 @@
 [
   {
-    "headline": "Robert Downey Jr. received the only full Endgame script",
-    "post": "Did you know Robert Downey Jr. was the only cast member to receive the entire screenplay for Avengers: Endgame? Directors Joe and Anthony Russo worked closely with him to shape Tony Stark's heroic final arc. \n\nWhat was your favorite moment from Stark's journey in the MCU?\n\n#AvengersEndgame #MarvelStudios #RobertDowneyJr",
-    "source": "Wikipedia",
-    "source_url": "https://en.wikipedia.org/wiki/Avengers%3A_Endgame",
-    "original_title": "Throwback fan trivia about Avengers: Endgame: an interesting behind-the-scenes production fact. Pick ONE specific fact from the text. Do not present it as breaking news.",
-    "kind": "card",
-    "key": "evergreen:avengers-endgame:an-interesting-behind-the-scenes-production-fact",
-    "type": "evergreen",
-    "photo_queries": [
-      "Avengers Endgame"
-    ]
-  },
-  {
     "headline": "Fox traded Ego rights for Negasonic powers",
     "post": "The 2016 superhero film Deadpool achieved massive commercial success by earning $782.6 million against a modest budget. The filmmakers secured permission from Marvel to change the mutant character Negasonic Teenage Warhead's powers into a literal warhead. This happened after 20th Century Fox traded the film rights for Ego the Living Planet to Marvel Studios.\n\nDid you prefer the character's updated powers in the movie or her original comic book abilities?\n\n#Deadpool #XMen #Marvel",
     "source": "Wikipedia",
@@ -103,6 +90,20 @@
     "type": "evergreen",
     "photo_queries": [
       "Hugh Jackman"
+    ]
+  },
+  {
+    "headline": "The Empire Strikes Back: budget grew to $30.5M",
+    "post": "The Empire Strikes Back initially had a budget of $8 million, but costs eventually rose to $30.5 million by the conclusion of the project. George Lucas funded the production independently by using his profits and taking out a loan from Bank of America.\n\nWould you have risked financial ruin to independently fund your own epic sequel, or played it safe with the studio?\n\n#Entertainment #Hollywood #PopCulture",
+    "source": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/The_Empire_Strikes_Back",
+    "original_title": "Throwback fan trivia about The Empire Strikes Back: a casting story: who else was considered or how the cast got their roles. Pick ONE specific fact from the text. Do not present it as breaking news.",
+    "kind": "card",
+    "key": "evergreen:the-empire-strikes-back:a-casting-story-who-else-was-considered-or-how-the-cast-got-their-roles",
+    "type": "evergreen",
+    "photo_queries": [
+      "Star Wars",
+      "Harrison Ford"
     ]
   }
 ]
