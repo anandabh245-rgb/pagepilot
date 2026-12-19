@@ -1,18 +1,5 @@
 [
   {
-    "headline": "Robert Downey Jr. received the entire script",
-    "post": "Robert Downey Jr. was the only actor to receive the entire screenplay for Avengers: Endgame. Directors Joe and Anthony Russo worked closely with the star to develop Tony Stark's heroic journey through the Marvel Cinematic Universe.\n\nWould you have given Tony Stark that exact ending, or did you want a different fate for Iron Man?\n\n#AvengersEndgame #MarvelStudios #IronMan",
-    "source": "Wikipedia",
-    "source_url": "https://en.wikipedia.org/wiki/Avengers%3A_Endgame",
-    "original_title": "Throwback fan trivia about Avengers: Endgame: a casting story: who else was considered or how the cast got their roles. Pick ONE specific fact from the text. Do not present it as breaking news.",
-    "kind": "card",
-    "key": "evergreen:avengers-endgame:a-casting-story-who-else-was-considered-or-how-the-cast-got-their-roles",
-    "type": "evergreen",
-    "photo_queries": [
-      "Avengers Endgame"
-    ]
-  },
-  {
     "headline": "Avengers: Infinity War filmed back-to-back with Endgame",
     "post": "Avengers: Infinity War was filmed back-to-back with its direct sequel, Avengers: Endgame, lasting from January to July 2017. The massive blockbuster even shot additional scenes in Scotland, Atlanta, and New York City. Did you prefer the shocking twists of Infinity War or the emotional conclusion in Endgame?\n\n#AvengersInfinityWar #MarvelStudios #MCU",
     "source": "Wikipedia",
@@ -105,6 +92,19 @@
     "photo_queries": [
       "Tim Burton",
       "Michael Keaton"
+    ]
+  },
+  {
+    "headline": "David Duchovny was considered for The Incredible Hulk",
+    "post": "David Duchovny was a front-runner to play Bruce Banner in The Incredible Hulk before Edward Norton joined the cast. Meanwhile, director Louis Leterrier originally wanted Mark Ruffalo for the iconic role.\n\nWould you prefer to see Duchovny or Ruffalo as the gamma-irradiated hero in the 2008 film?\n\n#TheIncredibleHulk #BruceBanner #MarvelCinematicUniverse",
+    "source": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/The_Incredible_Hulk_%28film%29",
+    "original_title": "Throwback fan trivia about The Incredible Hulk (film): a casting story: who else was considered or how the cast got their roles. Pick ONE specific fact from the text. Do not present it as breaking news.",
+    "kind": "card",
+    "key": "evergreen:the-incredible-hulk-film:a-casting-story-who-else-was-considered-or-how-the-cast-got-their-roles",
+    "type": "evergreen",
+    "photo_queries": [
+      "Incredible Hulk"
     ]
   }
 ]
