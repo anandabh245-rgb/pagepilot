@@ -2072,5 +2072,11 @@
     "headline": "Man of Tomorrow logo reveals chrome text",
     "type": "news",
     "posted_at": "2026-12-19T14:30:54.726268+00:00"
+  },
+  {
+    "key": "https://comicbook.com/movies/news/avengers-doomsday-debuts-with-second-lowest-cinemascore-in-the-mcu/",
+    "headline": "Avengers: Doomsday lands second-lowest MCU CinemaScore",
+    "type": "doomsday",
+    "posted_at": "2026-12-19T17:31:52.629252+00:00"
   }
 ]
