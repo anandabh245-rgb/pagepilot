@@ -1,18 +1,5 @@
 [
   {
-    "headline": "Avengers: Infinity War filmed back-to-back with Endgame",
-    "post": "Avengers: Infinity War was filmed back-to-back with its direct sequel, Avengers: Endgame, lasting from January to July 2017. The massive blockbuster even shot additional scenes in Scotland, Atlanta, and New York City. Did you prefer the shocking twists of Infinity War or the emotional conclusion in Endgame?\n\n#AvengersInfinityWar #MarvelStudios #MCU",
-    "source": "Wikipedia",
-    "source_url": "https://en.wikipedia.org/wiki/Avengers%3A_Infinity_War",
-    "original_title": "Throwback fan trivia about Avengers: Infinity War: an interesting behind-the-scenes production fact. Pick ONE specific fact from the text. Do not present it as breaking news.",
-    "kind": "card",
-    "key": "evergreen:avengers-infinity-war:an-interesting-behind-the-scenes-production-fact",
-    "type": "evergreen",
-    "photo_queries": [
-      "Avengers Infinity War"
-    ]
-  },
-  {
     "headline": "Chris Hemsworth grew bored of playing Thor",
     "post": "Chris Hemsworth actually felt a bit bored of playing the God of Thunder after four previous films. He wanted to take some risks, which led to a brand new look with shorter hair and a destroyed hammer. Taika Waititi even wanted to lean into the star's comedic skills for the movie.\n\nWould you rather see Thor keep his classic long hair or stick with the short Ragnarok style?\n\n#ThorRagnarok #ChrisHemsworth #Marvel",
     "source": "Wikipedia",
@@ -105,6 +92,19 @@
     "type": "evergreen",
     "photo_queries": [
       "Incredible Hulk"
+    ]
+  },
+  {
+    "headline": "Hunter B-15 was originally a male character",
+    "post": "Wunmi Mosaku originally auditioned for a role that was written as a male character before it was changed. The gender change did not alter the essence of the character.\n\nWould you prefer Hunter B-15 as originally written, or do you love the version we got? #Loki #Marvel #DisneyPlus",
+    "source": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/Loki_%28TV_series%29",
+    "original_title": "Throwback fan trivia about Loki (TV series): a casting story: who else was considered or how the cast got their roles. Pick ONE specific fact from the text. Do not present it as breaking news.",
+    "kind": "card",
+    "key": "evergreen:loki-tv-series:a-casting-story-who-else-was-considered-or-how-the-cast-got-their-roles",
+    "type": "evergreen",
+    "photo_queries": [
+      "Tom Hiddleston"
     ]
   }
 ]
