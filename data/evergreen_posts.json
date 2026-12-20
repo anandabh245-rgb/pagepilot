@@ -1,19 +1,5 @@
 [
   {
-    "headline": "Chris Hemsworth grew bored of playing Thor",
-    "post": "Chris Hemsworth actually felt a bit bored of playing the God of Thunder after four previous films. He wanted to take some risks, which led to a brand new look with shorter hair and a destroyed hammer. Taika Waititi even wanted to lean into the star's comedic skills for the movie.\n\nWould you rather see Thor keep his classic long hair or stick with the short Ragnarok style?\n\n#ThorRagnarok #ChrisHemsworth #Marvel",
-    "source": "Wikipedia",
-    "source_url": "https://en.wikipedia.org/wiki/Thor%3A_Ragnarok",
-    "original_title": "Throwback fan trivia about Thor: Ragnarok: how the film shaped later superhero or sci-fi movies. Pick ONE specific fact from the text. Do not present it as breaking news.",
-    "kind": "card",
-    "key": "evergreen:thor-ragnarok:how-the-film-shaped-later-superhero-or-sci-fi-movies",
-    "type": "evergreen",
-    "photo_queries": [
-      "Taika Waititi",
-      "Chris Hemsworth"
-    ]
-  },
-  {
     "headline": "Star Wars: Lucas wrote while losing hair",
     "post": "George Lucas suffered painful stomach issues and cut off clumps of his hair while struggling through the writing process for Star Wars.\n\nUpdates will follow.\n\n#Entertainment #Hollywood #PopCulture",
     "source": "Wikipedia",
@@ -105,6 +91,19 @@
     "type": "evergreen",
     "photo_queries": [
       "Tom Hiddleston"
+    ]
+  },
+  {
+    "headline": "Robert Downey Jr. was considered for Doom",
+    "post": "Robert Downey Jr. was initially considered for the role of Dr. Victor von Doom in Fantastic Four before later being cast as the character in the Marvel Cinematic Universe.\n\nIoan Gruffudd recalled his audition to play Reed Richards as humiliating. Meanwhile, Michael Chiklis portrayed Ben Grimm entirely through practical effects by his own insistence.\n\nWould you prefer seeing practical effects or CGI for The Thing?\n\n#FantasticFour #Marvel #MCU",
+    "source": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/Fantastic_Four_%282005_film%29",
+    "original_title": "Throwback fan trivia about Fantastic Four (2005 film): a casting story: who else was considered or how the cast got their roles. Pick ONE specific fact from the text. Do not present it as breaking news.",
+    "kind": "card",
+    "key": "evergreen:fantastic-four-2005-film:a-casting-story-who-else-was-considered-or-how-the-cast-got-their-roles",
+    "type": "evergreen",
+    "photo_queries": [
+      "Fantastic Four"
     ]
   }
 ]
