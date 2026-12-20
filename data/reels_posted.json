@@ -2108,5 +2108,11 @@
     "headline": "Return of the Jedi painting fails auction",
     "type": "news",
     "posted_at": "2026-12-20T14:46:39.250345+00:00"
+  },
+  {
+    "key": "https://comicbook.com/movies/news/doomsday-shatters-record-for-biggest-opening-day-box-office-set-by-another-mcu-movie/",
+    "headline": "Avengers: Doomsday pulls massive 533 million opening",
+    "type": "doomsday",
+    "posted_at": "2026-12-20T17:36:11.860330+00:00"
   }
 ]
