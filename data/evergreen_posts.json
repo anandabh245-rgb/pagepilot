@@ -1,32 +1,5 @@
 [
   {
-    "headline": "Star Wars: Lucas wrote while losing hair",
-    "post": "George Lucas suffered painful stomach issues and cut off clumps of his hair while struggling through the writing process for Star Wars.\n\nUpdates will follow.\n\n#Entertainment #Hollywood #PopCulture",
-    "source": "Wikipedia",
-    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_%28film%29",
-    "original_title": "Throwback fan trivia about Star Wars (film): an interesting behind-the-scenes production fact. Pick ONE specific fact from the text. Do not present it as breaking news.",
-    "kind": "card",
-    "key": "evergreen:star-wars-film:an-interesting-behind-the-scenes-production-fact",
-    "type": "evergreen",
-    "photo_queries": [
-      "Star Wars",
-      "George Lucas"
-    ]
-  },
-  {
-    "headline": "Edward Norton rewrote The Incredible Hulk script",
-    "post": "Edward Norton rewrote the script for The Incredible Hulk after joining the film in April 2007. Director Louis Leterrier originally wanted Mark Ruffalo to play Bruce Banner for the 2008 movie. Would you prefer to see Edward Norton or Mark Ruffalo continue in the role?\n\n#TheIncredibleHulk #EdwardNorton #Marvel",
-    "source": "Wikipedia",
-    "source_url": "https://en.wikipedia.org/wiki/The_Incredible_Hulk_%28film%29",
-    "original_title": "Throwback fan trivia about The Incredible Hulk (film): a box office, record or release fact. Pick ONE specific fact from the text. Do not present it as breaking news.",
-    "kind": "card",
-    "key": "evergreen:the-incredible-hulk-film:a-box-office-record-or-release-fact",
-    "type": "evergreen",
-    "photo_queries": [
-      "Incredible Hulk"
-    ]
-  },
-  {
     "headline": "Logan became the first live-action superhero film nominated for screenwriting",
     "post": "Hugh Jackman accepted a pay reduction to ensure that the 2017 film Logan would receive an R-rating. The Marvel movie was praised for its action scenes, emotional depth, and James Mangold's direction.\n\nDid you prefer the Western-inspired tone of this film or the multiversal team-ups in Deadpool & Wolverine?\n\n#Logan #HughJackman #Marvel",
     "source": "Wikipedia",
@@ -104,6 +77,34 @@
     "type": "evergreen",
     "photo_queries": [
       "Fantastic Four"
+    ]
+  },
+  {
+    "headline": "Hugh Jackman ate up to 8,000 calories daily for Wolverine",
+    "post": "Hugh Jackman ate up to 8,000 calories a day to prepare for his role as Logan in Deadpool & Wolverine. The film is the 34th movie in the Marvel Cinematic Universe and the first R-rated installment in the franchise.\n\nWould you be willing to follow that intense workout and diet routine, or would you rather stay on the sidelines? 🍿🎬🔥\n\n#DeadpoolAndWolverine #MarvelStudios #HughJackman",
+    "source": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/Deadpool_%26_Wolverine",
+    "original_title": "Throwback fan trivia about Deadpool & Wolverine: a box office, record or release fact. Pick ONE specific fact from the text. Do not present it as breaking news.",
+    "kind": "card",
+    "key": "evergreen:deadpool-wolverine:a-box-office-record-or-release-fact",
+    "type": "evergreen",
+    "photo_queries": [
+      "Hugh Jackman",
+      "Ryan Reynolds"
+    ]
+  },
+  {
+    "headline": "The Dark Knight: First film shot on high-resolution IMAX cameras",
+    "post": "The Dark Knight was the first major motion picture to be filmed with high-resolution IMAX cameras. Christopher Nolan avoided using computer-generated imagery unless necessary, insisting on practical stunts such as flipping an 18-wheel truck and blowing up a factory. Updates will follow.\n\n#Entertainment #Hollywood #PopCulture",
+    "source": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/The_Dark_Knight",
+    "original_title": "Throwback fan trivia about The Dark Knight: how the film shaped later superhero or sci-fi movies. Pick ONE specific fact from the text. Do not present it as breaking news.",
+    "kind": "card",
+    "key": "evergreen:the-dark-knight:how-the-film-shaped-later-superhero-or-sci-fi-movies",
+    "type": "evergreen",
+    "photo_queries": [
+      "Christopher Nolan",
+      "Christian Bale"
     ]
   }
 ]
