@@ -1,19 +1,5 @@
 [
   {
-    "headline": "The Empire Strikes Back: budget grew to $30.5M",
-    "post": "The Empire Strikes Back initially had a budget of $8 million, but costs eventually rose to $30.5 million by the conclusion of the project. George Lucas funded the production independently by using his profits and taking out a loan from Bank of America.\n\nWould you have risked financial ruin to independently fund your own epic sequel, or played it safe with the studio?\n\n#Entertainment #Hollywood #PopCulture",
-    "source": "Wikipedia",
-    "source_url": "https://en.wikipedia.org/wiki/The_Empire_Strikes_Back",
-    "original_title": "Throwback fan trivia about The Empire Strikes Back: a casting story: who else was considered or how the cast got their roles. Pick ONE specific fact from the text. Do not present it as breaking news.",
-    "kind": "card",
-    "key": "evergreen:the-empire-strikes-back:a-casting-story-who-else-was-considered-or-how-the-cast-got-their-roles",
-    "type": "evergreen",
-    "photo_queries": [
-      "Star Wars",
-      "Harrison Ford"
-    ]
-  },
-  {
     "headline": "Michael Keaton's casting in Batman sparked huge controversy",
     "post": "Before Michael Keaton suited up for the 1989 Batman film directed by Tim Burton, fans heavily doubted a comedic actor could handle a serious role. Warner Bros. even faced severe backlash after announcing the creative direction. Would you have protested this casting choice or trusted the vision from day one?\n\n#Batman #MichaelKeaton #TimBurton",
     "source": "Wikipedia",
@@ -105,6 +91,20 @@
     "type": "evergreen",
     "photo_queries": [
       "Ryan Reynolds"
+    ]
+  },
+  {
+    "headline": "Jacob Batalon lost 102 pounds for No Way Home",
+    "post": "Jacob Batalon lost 102 pounds for his role in Spider-Man: No Way Home. The actor also revealed he improvised most of his lines throughout the movie. 🕷️\n\nDid you prefer seeing Ned explore his new sorcery abilities or stick to being Peter's best friend?\n\n#SpiderManNoWayHome #JacobBatalon #MarvelStudios",
+    "source": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/Spider-Man%3A_No_Way_Home",
+    "original_title": "Throwback fan trivia about Spider-Man: No Way Home: how the film shaped later superhero or sci-fi movies. Pick ONE specific fact from the text. Do not present it as breaking news.",
+    "kind": "card",
+    "key": "evergreen:spider-man-no-way-home:how-the-film-shaped-later-superhero-or-sci-fi-movies",
+    "type": "evergreen",
+    "photo_queries": [
+      "Spider-Man No Way Home",
+      "Tom Holland"
     ]
   }
 ]
