@@ -1,18 +1,5 @@
 [
   {
-    "headline": "David Duchovny was considered for The Incredible Hulk",
-    "post": "David Duchovny was a front-runner to play Bruce Banner in The Incredible Hulk before Edward Norton joined the cast. Meanwhile, director Louis Leterrier originally wanted Mark Ruffalo for the iconic role.\n\nWould you prefer to see Duchovny or Ruffalo as the gamma-irradiated hero in the 2008 film?\n\n#TheIncredibleHulk #BruceBanner #MarvelCinematicUniverse",
-    "source": "Wikipedia",
-    "source_url": "https://en.wikipedia.org/wiki/The_Incredible_Hulk_%28film%29",
-    "original_title": "Throwback fan trivia about The Incredible Hulk (film): a casting story: who else was considered or how the cast got their roles. Pick ONE specific fact from the text. Do not present it as breaking news.",
-    "kind": "card",
-    "key": "evergreen:the-incredible-hulk-film:a-casting-story-who-else-was-considered-or-how-the-cast-got-their-roles",
-    "type": "evergreen",
-    "photo_queries": [
-      "Incredible Hulk"
-    ]
-  },
-  {
     "headline": "Hunter B-15 was originally a male character",
     "post": "Wunmi Mosaku originally auditioned for a role that was written as a male character before it was changed. The gender change did not alter the essence of the character.\n\nWould you prefer Hunter B-15 as originally written, or do you love the version we got? #Loki #Marvel #DisneyPlus",
     "source": "Wikipedia",
@@ -104,6 +91,20 @@
     "type": "evergreen",
     "photo_queries": [
       "Avengers Infinity War"
+    ]
+  },
+  {
+    "headline": "X-Men movie rights bought in 1994",
+    "post": "Hugh Jackman was cast as Wolverine just three weeks into filming the 2000 X-Men movie. Bryan Singer originally hesitated to direct the comic book adaptation until the film's themes of prejudice were presented to him.\n\nBefore the studio greenlit the project, several characters including Beast and the Danger Room had to be cut from the script to lower the budget.\n\nWould you prefer the movie with the Danger Room included, or do you think cutting it helped focus the story better?\n\n#XMen #HughJackman #MarvelMovies",
+    "source": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/X-Men_%28film%29",
+    "original_title": "Throwback fan trivia about X-Men (film): an interesting behind-the-scenes production fact. Pick ONE specific fact from the text. Do not present it as breaking news.",
+    "kind": "card",
+    "key": "evergreen:x-men-film:an-interesting-behind-the-scenes-production-fact",
+    "type": "evergreen",
+    "photo_queries": [
+      "X-Men",
+      "Hugh Jackman"
     ]
   }
 ]
