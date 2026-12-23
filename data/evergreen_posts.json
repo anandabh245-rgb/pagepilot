@@ -1,19 +1,5 @@
 [
   {
-    "headline": "Michael Keaton's casting in Batman sparked huge controversy",
-    "post": "Before Michael Keaton suited up for the 1989 Batman film directed by Tim Burton, fans heavily doubted a comedic actor could handle a serious role. Warner Bros. even faced severe backlash after announcing the creative direction. Would you have protested this casting choice or trusted the vision from day one?\n\n#Batman #MichaelKeaton #TimBurton",
-    "source": "Wikipedia",
-    "source_url": "https://en.wikipedia.org/wiki/Batman_%281989_film%29",
-    "original_title": "Throwback fan trivia about Batman (1989 film): how the film shaped later superhero or sci-fi movies. Pick ONE specific fact from the text. Do not present it as breaking news.",
-    "kind": "card",
-    "key": "evergreen:batman-1989-film:how-the-film-shaped-later-superhero-or-sci-fi-movies",
-    "type": "evergreen",
-    "photo_queries": [
-      "Tim Burton",
-      "Michael Keaton"
-    ]
-  },
-  {
     "headline": "David Duchovny was considered for The Incredible Hulk",
     "post": "David Duchovny was a front-runner to play Bruce Banner in The Incredible Hulk before Edward Norton joined the cast. Meanwhile, director Louis Leterrier originally wanted Mark Ruffalo for the iconic role.\n\nWould you prefer to see Duchovny or Ruffalo as the gamma-irradiated hero in the 2008 film?\n\n#TheIncredibleHulk #BruceBanner #MarvelCinematicUniverse",
     "source": "Wikipedia",
@@ -105,6 +91,19 @@
     "photo_queries": [
       "Spider-Man No Way Home",
       "Tom Holland"
+    ]
+  },
+  {
+    "headline": "Avengers: Infinity War crossed two billion dollars",
+    "post": "Avengers: Infinity War became the first superhero film to gross over two billion dollars worldwide. The massive blockbuster also earned a nomination for Best Visual Effects at the Academy Awards.\n\nWould you rank this as Marvel's biggest cinematic triumph, or does another MCU movie take the crown?\n\n#AvengersInfinityWar #MarvelStudios #BoxOffice",
+    "source": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/Avengers%3A_Infinity_War",
+    "original_title": "Throwback fan trivia about Avengers: Infinity War: a box office, record or release fact. Pick ONE specific fact from the text. Do not present it as breaking news.",
+    "kind": "card",
+    "key": "evergreen:avengers-infinity-war:a-box-office-record-or-release-fact",
+    "type": "evergreen",
+    "photo_queries": [
+      "Avengers Infinity War"
     ]
   }
 ]
