@@ -1,18 +1,5 @@
 [
   {
-    "headline": "Robert Downey Jr. was considered for Doom",
-    "post": "Robert Downey Jr. was initially considered for the role of Dr. Victor von Doom in Fantastic Four before later being cast as the character in the Marvel Cinematic Universe.\n\nIoan Gruffudd recalled his audition to play Reed Richards as humiliating. Meanwhile, Michael Chiklis portrayed Ben Grimm entirely through practical effects by his own insistence.\n\nWould you prefer seeing practical effects or CGI for The Thing?\n\n#FantasticFour #Marvel #MCU",
-    "source": "Wikipedia",
-    "source_url": "https://en.wikipedia.org/wiki/Fantastic_Four_%282005_film%29",
-    "original_title": "Throwback fan trivia about Fantastic Four (2005 film): a casting story: who else was considered or how the cast got their roles. Pick ONE specific fact from the text. Do not present it as breaking news.",
-    "kind": "card",
-    "key": "evergreen:fantastic-four-2005-film:a-casting-story-who-else-was-considered-or-how-the-cast-got-their-roles",
-    "type": "evergreen",
-    "photo_queries": [
-      "Fantastic Four"
-    ]
-  },
-  {
     "headline": "Hugh Jackman ate up to 8,000 calories daily for Wolverine",
     "post": "Hugh Jackman ate up to 8,000 calories a day to prepare for his role as Logan in Deadpool & Wolverine. The film is the 34th movie in the Marvel Cinematic Universe and the first R-rated installment in the franchise.\n\nWould you be willing to follow that intense workout and diet routine, or would you rather stay on the sidelines? 🍿🎬🔥\n\n#DeadpoolAndWolverine #MarvelStudios #HughJackman",
     "source": "Wikipedia",
@@ -106,6 +93,19 @@
     "photo_queries": [
       "Iron Man",
       "Robert Downey Jr"
+    ]
+  },
+  {
+    "headline": "Hugh Jackman took a pay cut for Logan",
+    "post": "Hugh Jackman accepted a pay reduction to ensure that Logan would receive an R-rating. The 2017 Marvel superhero film became the third-highest-grossing R-rated film at its release.\n\nWould you prefer more R-rated superhero movies or PG-13 blockbusters?\n\n#Logan #HughJackman #Wolverine",
+    "source": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/Logan_%28film%29",
+    "original_title": "Throwback fan trivia about Logan (film): an interesting behind-the-scenes production fact. Pick ONE specific fact from the text. Do not present it as breaking news.",
+    "kind": "card",
+    "key": "evergreen:logan-film:an-interesting-behind-the-scenes-production-fact",
+    "type": "evergreen",
+    "photo_queries": [
+      "Hugh Jackman"
     ]
   }
 ]
