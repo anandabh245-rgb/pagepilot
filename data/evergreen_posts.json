@@ -1,19 +1,5 @@
 [
   {
-    "headline": "The Dark Knight: First film shot on high-resolution IMAX cameras",
-    "post": "The Dark Knight was the first major motion picture to be filmed with high-resolution IMAX cameras. Christopher Nolan avoided using computer-generated imagery unless necessary, insisting on practical stunts such as flipping an 18-wheel truck and blowing up a factory. Updates will follow.\n\n#Entertainment #Hollywood #PopCulture",
-    "source": "Wikipedia",
-    "source_url": "https://en.wikipedia.org/wiki/The_Dark_Knight",
-    "original_title": "Throwback fan trivia about The Dark Knight: how the film shaped later superhero or sci-fi movies. Pick ONE specific fact from the text. Do not present it as breaking news.",
-    "kind": "card",
-    "key": "evergreen:the-dark-knight:how-the-film-shaped-later-superhero-or-sci-fi-movies",
-    "type": "evergreen",
-    "photo_queries": [
-      "Christopher Nolan",
-      "Christian Bale"
-    ]
-  },
-  {
     "headline": "Fox traded Ego rights for Negasonic Warhead",
     "post": "Did you know 20th Century Fox traded the film rights for Ego the Living Planet to Marvel Studios so they could change Negasonic Teenage Warhead's powers into literal atomic bursts? Director Tim Miller personally secured this unique deal with Marvel president Kevin Feige before production began.\n\nWould you have kept Negasonic's original telepathic comic powers or do you prefer her explosive movie upgrades?\n\n#Deadpool #Marvel #XMen",
     "source": "Wikipedia",
@@ -105,6 +91,19 @@
     "type": "evergreen",
     "photo_queries": [
       "Brie Larson"
+    ]
+  },
+  {
+    "headline": "Joaquin Phoenix declined Marvel before Joker",
+    "post": "Joaquin Phoenix previously turned down acting in the Marvel Cinematic Universe because he would have been required to reprise a role in multiple films. He also initially ruled out playing the Joker because he thought the character had already been done before. 🤡\n\nTodd Phillips pitched the gritty psychological thriller to Warner Bros. after wanting to create a grounded comic book film that turned the genre on its head. \n\nWould you have liked to see Phoenix join the MCU instead? 🎬\n\n#Joker #JoaquinPhoenix #DCComics",
+    "source": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/Joker_%282019_film%29",
+    "original_title": "Throwback fan trivia about Joker (2019 film): an interesting behind-the-scenes production fact. Pick ONE specific fact from the text. Do not present it as breaking news.",
+    "kind": "card",
+    "key": "evergreen:joker-2019-film:an-interesting-behind-the-scenes-production-fact",
+    "type": "evergreen",
+    "photo_queries": [
+      "Joaquin Phoenix"
     ]
   }
 ]
