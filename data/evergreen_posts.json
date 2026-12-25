@@ -1,19 +1,5 @@
 [
   {
-    "headline": "Hugh Jackman ate up to 8,000 calories daily for Wolverine",
-    "post": "Hugh Jackman ate up to 8,000 calories a day to prepare for his role as Logan in Deadpool & Wolverine. The film is the 34th movie in the Marvel Cinematic Universe and the first R-rated installment in the franchise.\n\nWould you be willing to follow that intense workout and diet routine, or would you rather stay on the sidelines? 🍿🎬🔥\n\n#DeadpoolAndWolverine #MarvelStudios #HughJackman",
-    "source": "Wikipedia",
-    "source_url": "https://en.wikipedia.org/wiki/Deadpool_%26_Wolverine",
-    "original_title": "Throwback fan trivia about Deadpool & Wolverine: a box office, record or release fact. Pick ONE specific fact from the text. Do not present it as breaking news.",
-    "kind": "card",
-    "key": "evergreen:deadpool-wolverine:a-box-office-record-or-release-fact",
-    "type": "evergreen",
-    "photo_queries": [
-      "Hugh Jackman",
-      "Ryan Reynolds"
-    ]
-  },
-  {
     "headline": "The Dark Knight: First film shot on high-resolution IMAX cameras",
     "post": "The Dark Knight was the first major motion picture to be filmed with high-resolution IMAX cameras. Christopher Nolan avoided using computer-generated imagery unless necessary, insisting on practical stunts such as flipping an 18-wheel truck and blowing up a factory. Updates will follow.\n\n#Entertainment #Hollywood #PopCulture",
     "source": "Wikipedia",
@@ -106,6 +92,19 @@
     "type": "evergreen",
     "photo_queries": [
       "Hugh Jackman"
+    ]
+  },
+  {
+    "headline": "Captain Marvel's Mar-Vell was originally male",
+    "post": "Mar-Vell was originally written as a male love interest for Carol Danvers in Captain Marvel. Co-director Anna Boden suggested casting a woman instead after the team struggled to cast the character. This led to combining the role with the Supreme Intelligence storyline to give Danvers a female mentor.\n\nWould you prefer Mar-Vell stayed a male character or do you like the female mentor twist?\n\n#CaptainMarvel #BrieLarson #MarvelStudios",
+    "source": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/Captain_Marvel_%28film%29",
+    "original_title": "Throwback fan trivia about Captain Marvel (film): a casting story: who else was considered or how the cast got their roles. Pick ONE specific fact from the text. Do not present it as breaking news.",
+    "kind": "card",
+    "key": "evergreen:captain-marvel-film:a-casting-story-who-else-was-considered-or-how-the-cast-got-their-roles",
+    "type": "evergreen",
+    "photo_queries": [
+      "Brie Larson"
     ]
   }
 ]
