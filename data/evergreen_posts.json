@@ -1,32 +1,5 @@
 [
   {
-    "headline": "Avengers: Infinity War crossed two billion dollars",
-    "post": "Avengers: Infinity War became the first superhero film to gross over two billion dollars worldwide. The massive blockbuster also earned a nomination for Best Visual Effects at the Academy Awards.\n\nWould you rank this as Marvel's biggest cinematic triumph, or does another MCU movie take the crown?\n\n#AvengersInfinityWar #MarvelStudios #BoxOffice",
-    "source": "Wikipedia",
-    "source_url": "https://en.wikipedia.org/wiki/Avengers%3A_Infinity_War",
-    "original_title": "Throwback fan trivia about Avengers: Infinity War: a box office, record or release fact. Pick ONE specific fact from the text. Do not present it as breaking news.",
-    "kind": "card",
-    "key": "evergreen:avengers-infinity-war:a-box-office-record-or-release-fact",
-    "type": "evergreen",
-    "photo_queries": [
-      "Avengers Infinity War"
-    ]
-  },
-  {
-    "headline": "X-Men movie rights bought in 1994",
-    "post": "Hugh Jackman was cast as Wolverine just three weeks into filming the 2000 X-Men movie. Bryan Singer originally hesitated to direct the comic book adaptation until the film's themes of prejudice were presented to him.\n\nBefore the studio greenlit the project, several characters including Beast and the Danger Room had to be cut from the script to lower the budget.\n\nWould you prefer the movie with the Danger Room included, or do you think cutting it helped focus the story better?\n\n#XMen #HughJackman #MarvelMovies",
-    "source": "Wikipedia",
-    "source_url": "https://en.wikipedia.org/wiki/X-Men_%28film%29",
-    "original_title": "Throwback fan trivia about X-Men (film): an interesting behind-the-scenes production fact. Pick ONE specific fact from the text. Do not present it as breaking news.",
-    "kind": "card",
-    "key": "evergreen:x-men-film:an-interesting-behind-the-scenes-production-fact",
-    "type": "evergreen",
-    "photo_queries": [
-      "X-Men",
-      "Hugh Jackman"
-    ]
-  },
-  {
     "headline": "Iron Man actors created their own dialogue",
     "post": "Actors in the 2008 blockbuster Iron Man were free to create their own dialogue during filming because pre-production was focused on the story and action. Robert Downey Jr. even had an office next to the director, which allowed him greater involvement in adding humor to the script. \n\nWould you have preferred the original written lines or this improvised approach for Tony Stark? \n\n#IronMan #RobertDowneyJr #MarvelCinematicUniverse",
     "source": "Wikipedia",
@@ -104,6 +77,34 @@
     "photo_queries": [
       "Star Wars",
       "George Lucas"
+    ]
+  },
+  {
+    "headline": "Hugh Jackman ate 8,000 calories daily for Wolverine",
+    "post": "Hugh Jackman ate up to 8,000 calories a day to prepare for his return as Logan in Deadpool & Wolverine. To keep the emotional focus strictly on Wolverine and his regrets, the deaths of his fellow X-Men were depicted through sound design only.\n\nWould you rather see more comic-accurate costumes or brand-new variants on the big screen?\n\n#DeadpoolAndWolverine #Wolverine #MCU",
+    "source": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/Deadpool_%26_Wolverine",
+    "original_title": "Throwback fan trivia about Deadpool & Wolverine: how the film shaped later superhero or sci-fi movies. Pick ONE specific fact from the text. Do not present it as breaking news.",
+    "kind": "card",
+    "key": "evergreen:deadpool-wolverine:how-the-film-shaped-later-superhero-or-sci-fi-movies",
+    "type": "evergreen",
+    "photo_queries": [
+      "Hugh Jackman",
+      "Ryan Reynolds"
+    ]
+  },
+  {
+    "headline": "Force Awakens had a budget of $536 million",
+    "post": "Star Wars: The Force Awakens stands as the second most expensive film ever made with a net budget of $536 million. J.J. Abrams directed the 2015 blockbuster which follows Rey, Finn, Poe, and Han Solo on their search for Luke Skywalker. 🚀\n\nWould you have wanted Brad Bird to direct instead of Abrams? 🎬\n\n#StarWars #TheForceAwakens #BoxOffice",
+    "source": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars%3A_The_Force_Awakens",
+    "original_title": "Throwback fan trivia about Star Wars: The Force Awakens: a box office, record or release fact. Pick ONE specific fact from the text. Do not present it as breaking news.",
+    "kind": "card",
+    "key": "evergreen:star-wars-the-force-awakens:a-box-office-record-or-release-fact",
+    "type": "evergreen",
+    "photo_queries": [
+      "Star Wars",
+      "Daisy Ridley"
     ]
   }
 ]
