@@ -1,19 +1,5 @@
 [
   {
-    "headline": "Iron Man actors created their own dialogue",
-    "post": "Actors in the 2008 blockbuster Iron Man were free to create their own dialogue during filming because pre-production was focused on the story and action. Robert Downey Jr. even had an office next to the director, which allowed him greater involvement in adding humor to the script. \n\nWould you have preferred the original written lines or this improvised approach for Tony Stark? \n\n#IronMan #RobertDowneyJr #MarvelCinematicUniverse",
-    "source": "Wikipedia",
-    "source_url": "https://en.wikipedia.org/wiki/Iron_Man_%282008_film%29",
-    "original_title": "Throwback fan trivia about Iron Man (2008 film): a box office, record or release fact. Pick ONE specific fact from the text. Do not present it as breaking news.",
-    "kind": "card",
-    "key": "evergreen:iron-man-2008-film:a-box-office-record-or-release-fact",
-    "type": "evergreen",
-    "photo_queries": [
-      "Iron Man",
-      "Robert Downey Jr"
-    ]
-  },
-  {
     "headline": "Hugh Jackman took a pay cut for Logan",
     "post": "Hugh Jackman accepted a pay reduction to ensure that Logan would receive an R-rating. The 2017 Marvel superhero film became the third-highest-grossing R-rated film at its release.\n\nWould you prefer more R-rated superhero movies or PG-13 blockbusters?\n\n#Logan #HughJackman #Wolverine",
     "source": "Wikipedia",
@@ -105,6 +91,19 @@
     "photo_queries": [
       "Star Wars",
       "Daisy Ridley"
+    ]
+  },
+  {
+    "headline": "Fox traded Ego rights for Negasonic power",
+    "post": "The filmmakers behind the 2016 Deadpool movie needed special permission from Marvel to change Negasonic Teenage Warhead's comic book powers into a literal warhead. 💥\n\nThat permission came with a creative trade. 20th Century Fox gave Marvel Studios the film rights to the character Ego the Living Planet so James Gunn could use him in Guardians of the Galaxy Vol. 2!\n\nWould you have swapped Ego for that explosive upgrade? 🤔\n\n#Deadpool #Marvel #XMen",
+    "source": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/Deadpool_%28film%29",
+    "original_title": "Throwback fan trivia about Deadpool (film): a casting story: who else was considered or how the cast got their roles. Pick ONE specific fact from the text. Do not present it as breaking news.",
+    "kind": "card",
+    "key": "evergreen:deadpool-film:a-casting-story-who-else-was-considered-or-how-the-cast-got-their-roles",
+    "type": "evergreen",
+    "photo_queries": [
+      "Ryan Reynolds"
     ]
   }
 ]
