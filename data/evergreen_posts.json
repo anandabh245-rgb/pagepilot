@@ -1,18 +1,5 @@
 [
   {
-    "headline": "Captain Marvel's Mar-Vell was originally male",
-    "post": "Mar-Vell was originally written as a male love interest for Carol Danvers in Captain Marvel. Co-director Anna Boden suggested casting a woman instead after the team struggled to cast the character. This led to combining the role with the Supreme Intelligence storyline to give Danvers a female mentor.\n\nWould you prefer Mar-Vell stayed a male character or do you like the female mentor twist?\n\n#CaptainMarvel #BrieLarson #MarvelStudios",
-    "source": "Wikipedia",
-    "source_url": "https://en.wikipedia.org/wiki/Captain_Marvel_%28film%29",
-    "original_title": "Throwback fan trivia about Captain Marvel (film): a casting story: who else was considered or how the cast got their roles. Pick ONE specific fact from the text. Do not present it as breaking news.",
-    "kind": "card",
-    "key": "evergreen:captain-marvel-film:a-casting-story-who-else-was-considered-or-how-the-cast-got-their-roles",
-    "type": "evergreen",
-    "photo_queries": [
-      "Brie Larson"
-    ]
-  },
-  {
     "headline": "Joaquin Phoenix declined Marvel before Joker",
     "post": "Joaquin Phoenix previously turned down acting in the Marvel Cinematic Universe because he would have been required to reprise a role in multiple films. He also initially ruled out playing the Joker because he thought the character had already been done before. 🤡\n\nTodd Phillips pitched the gritty psychological thriller to Warner Bros. after wanting to create a grounded comic book film that turned the genre on its head. \n\nWould you have liked to see Phoenix join the MCU instead? 🎬\n\n#Joker #JoaquinPhoenix #DCComics",
     "source": "Wikipedia",
@@ -105,6 +92,20 @@
     "photo_queries": [
       "Christopher Nolan",
       "Christian Bale"
+    ]
+  },
+  {
+    "headline": "Chris Hemsworth grew a bit bored of Thor",
+    "post": "Chris Hemsworth felt a bit bored of portraying Thor after playing the hero four previous times. To shake things up, the Marvel Studios sequel Thor: Ragnarok gave the Avenger shorter hair, a new outfit, a destroyed hammer, and a missing eye! ⚡️\n\nDid you prefer Thor with his classic long hair or this stripped-down look?\n\n#ThorRagnarok #ChrisHemsworth #MarvelCinematicUniverse",
+    "source": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/Thor%3A_Ragnarok",
+    "original_title": "Throwback fan trivia about Thor: Ragnarok: a box office, record or release fact. Pick ONE specific fact from the text. Do not present it as breaking news.",
+    "kind": "card",
+    "key": "evergreen:thor-ragnarok:a-box-office-record-or-release-fact",
+    "type": "evergreen",
+    "photo_queries": [
+      "Taika Waititi",
+      "Chris Hemsworth"
     ]
   }
 ]
