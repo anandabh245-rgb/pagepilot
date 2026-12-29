@@ -1,18 +1,5 @@
 [
   {
-    "headline": "Hugh Jackman took a pay cut for Logan",
-    "post": "Hugh Jackman accepted a pay reduction to ensure that Logan would receive an R-rating. The 2017 Marvel superhero film became the third-highest-grossing R-rated film at its release.\n\nWould you prefer more R-rated superhero movies or PG-13 blockbusters?\n\n#Logan #HughJackman #Wolverine",
-    "source": "Wikipedia",
-    "source_url": "https://en.wikipedia.org/wiki/Logan_%28film%29",
-    "original_title": "Throwback fan trivia about Logan (film): an interesting behind-the-scenes production fact. Pick ONE specific fact from the text. Do not present it as breaking news.",
-    "kind": "card",
-    "key": "evergreen:logan-film:an-interesting-behind-the-scenes-production-fact",
-    "type": "evergreen",
-    "photo_queries": [
-      "Hugh Jackman"
-    ]
-  },
-  {
     "headline": "Captain Marvel's Mar-Vell was originally male",
     "post": "Mar-Vell was originally written as a male love interest for Carol Danvers in Captain Marvel. Co-director Anna Boden suggested casting a woman instead after the team struggled to cast the character. This led to combining the role with the Supreme Intelligence storyline to give Danvers a female mentor.\n\nWould you prefer Mar-Vell stayed a male character or do you like the female mentor twist?\n\n#CaptainMarvel #BrieLarson #MarvelStudios",
     "source": "Wikipedia",
@@ -104,6 +91,20 @@
     "type": "evergreen",
     "photo_queries": [
       "Ryan Reynolds"
+    ]
+  },
+  {
+    "headline": "The Dark Knight: First film shot on IMAX",
+    "post": "The Dark Knight made history as the first major motion picture to be filmed using high-resolution IMAX cameras. Christopher Nolan also avoided computer-generated imagery when possible, insisting on practical stunts like flipping an 18-wheel truck.\n\nUpdates will follow as this story continues to develop.\n\n#Entertainment #Hollywood #PopCulture",
+    "source": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/The_Dark_Knight",
+    "original_title": "Throwback fan trivia about The Dark Knight: a casting story: who else was considered or how the cast got their roles. Pick ONE specific fact from the text. Do not present it as breaking news.",
+    "kind": "card",
+    "key": "evergreen:the-dark-knight:a-casting-story-who-else-was-considered-or-how-the-cast-got-their-roles",
+    "type": "evergreen",
+    "photo_queries": [
+      "Christopher Nolan",
+      "Christian Bale"
     ]
   }
 ]
