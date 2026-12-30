@@ -1,32 +1,5 @@
 [
   {
-    "headline": "Avengers: Infinity War was filmed back-to-back with Endgame",
-    "post": "Avengers: Infinity War shot continuously with its direct sequel, Avengers: Endgame, during a massive production window that lasted until July 2017. The blockbuster brought together an enormous ensemble cast to stop Thanos from collecting the six Infinity Stones.\n\nWould Thor have beaten Thanos if he had aimed for the head instead?\n\n#AvengersInfinityWar #MarvelStudios #MCU",
-    "source": "Wikipedia",
-    "source_url": "https://en.wikipedia.org/wiki/Avengers%3A_Infinity_War",
-    "original_title": "Throwback fan trivia about Avengers: Infinity War: how the film shaped later superhero or sci-fi movies. Pick ONE specific fact from the text. Do not present it as breaking news.",
-    "kind": "card",
-    "key": "evergreen:avengers-infinity-war:how-the-film-shaped-later-superhero-or-sci-fi-movies",
-    "type": "evergreen",
-    "photo_queries": [
-      "Avengers Infinity War"
-    ]
-  },
-  {
-    "headline": "Star Wars Cast Expected the Film to Fail",
-    "post": "Star Wars faced early struggles when the cast and crew believed the 1977 movie would be a complete failure. Production also went $3 million over budget due to various delays during filming.\n\nFurther updates regarding the history of the franchise will follow.\n\n#Entertainment #Hollywood #PopCulture",
-    "source": "Wikipedia",
-    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_%28film%29",
-    "original_title": "Throwback fan trivia about Star Wars (film): a casting story: who else was considered or how the cast got their roles. Pick ONE specific fact from the text. Do not present it as breaking news.",
-    "kind": "card",
-    "key": "evergreen:star-wars-film:a-casting-story-who-else-was-considered-or-how-the-cast-got-their-roles",
-    "type": "evergreen",
-    "photo_queries": [
-      "Star Wars",
-      "George Lucas"
-    ]
-  },
-  {
     "headline": "Hugh Jackman ate 8,000 calories daily for Wolverine",
     "post": "Hugh Jackman ate up to 8,000 calories a day to prepare for his return as Logan in Deadpool & Wolverine. To keep the emotional focus strictly on Wolverine and his regrets, the deaths of his fellow X-Men were depicted through sound design only.\n\nWould you rather see more comic-accurate costumes or brand-new variants on the big screen?\n\n#DeadpoolAndWolverine #Wolverine #MCU",
     "source": "Wikipedia",
@@ -107,6 +80,34 @@
     "photo_queries": [
       "Star Wars",
       "Felicity Jones"
+    ]
+  },
+  {
+    "headline": "Brad Bird was reportedly the top choice to direct Star Wars: The Force Awakens",
+    "post": "Brad Bird was reportedly the top choice to helm Star Wars: The Force Awakens before having to withdraw due to his commitments to Tomorrowland. Early script drafts also positioned Luke Skywalker to appear midway through the story until writers realized he completely took over the movie. Would you have preferred Luke to show up earlier or stick with the final theatrical reveal? 🎬✨\n\n#StarWars #TheForceAwakens #Lucasfilm",
+    "source": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars%3A_The_Force_Awakens",
+    "original_title": "Throwback fan trivia about Star Wars: The Force Awakens: a casting story: who else was considered or how the cast got their roles. Pick ONE specific fact from the text. Do not present it as breaking news.",
+    "kind": "card",
+    "key": "evergreen:star-wars-the-force-awakens:a-casting-story-who-else-was-considered-or-how-the-cast-got-their-roles",
+    "type": "evergreen",
+    "photo_queries": [
+      "Star Wars",
+      "Daisy Ridley"
+    ]
+  },
+  {
+    "headline": "Star Wars: The Force Awakens cost $536 million",
+    "post": "Star Wars: The Force Awakens had a net budget of $536 million, making it the second most expensive film ever made. Early script drafts featured Luke Skywalker appearing midway through the story, but writers found he took over the movie. \n\nDo you think Luke should have appeared earlier or was the final scene reveal better? \n\n#StarWars #TheForceAwakens #Lucasfilm",
+    "source": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars%3A_The_Force_Awakens",
+    "original_title": "Throwback fan trivia about Star Wars: The Force Awakens: how the film shaped later superhero or sci-fi movies. Pick ONE specific fact from the text. Do not present it as breaking news.",
+    "kind": "card",
+    "key": "evergreen:star-wars-the-force-awakens:how-the-film-shaped-later-superhero-or-sci-fi-movies",
+    "type": "evergreen",
+    "photo_queries": [
+      "Star Wars",
+      "Daisy Ridley"
     ]
   }
 ]
