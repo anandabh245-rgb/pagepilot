@@ -2432,5 +2432,11 @@
     "headline": "Joe Russo says Marvel movies are kids' movies",
     "type": "news",
     "posted_at": "2026-12-29T22:01:36.696443+00:00"
+  },
+  {
+    "key": "https://comicbook.com/movies/news/avengers-endgame-star-has-hilarious-reaction-to-doomsdays-twist-ending/",
+    "headline": "Avengers: Endgame Star Reacts To Doomsday Twist",
+    "type": "doomsday",
+    "posted_at": "2026-12-30T01:02:09.510841+00:00"
   }
 ]
