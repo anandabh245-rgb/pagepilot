@@ -1,18 +1,5 @@
 [
   {
-    "headline": "Joaquin Phoenix declined Marvel before Joker",
-    "post": "Joaquin Phoenix previously turned down acting in the Marvel Cinematic Universe because he would have been required to reprise a role in multiple films. He also initially ruled out playing the Joker because he thought the character had already been done before. 🤡\n\nTodd Phillips pitched the gritty psychological thriller to Warner Bros. after wanting to create a grounded comic book film that turned the genre on its head. \n\nWould you have liked to see Phoenix join the MCU instead? 🎬\n\n#Joker #JoaquinPhoenix #DCComics",
-    "source": "Wikipedia",
-    "source_url": "https://en.wikipedia.org/wiki/Joker_%282019_film%29",
-    "original_title": "Throwback fan trivia about Joker (2019 film): an interesting behind-the-scenes production fact. Pick ONE specific fact from the text. Do not present it as breaking news.",
-    "kind": "card",
-    "key": "evergreen:joker-2019-film:an-interesting-behind-the-scenes-production-fact",
-    "type": "evergreen",
-    "photo_queries": [
-      "Joaquin Phoenix"
-    ]
-  },
-  {
     "headline": "Avengers: Infinity War was filmed back-to-back with Endgame",
     "post": "Avengers: Infinity War shot continuously with its direct sequel, Avengers: Endgame, during a massive production window that lasted until July 2017. The blockbuster brought together an enormous ensemble cast to stop Thanos from collecting the six Infinity Stones.\n\nWould Thor have beaten Thanos if he had aimed for the head instead?\n\n#AvengersInfinityWar #MarvelStudios #MCU",
     "source": "Wikipedia",
@@ -106,6 +93,20 @@
     "photo_queries": [
       "Taika Waititi",
       "Chris Hemsworth"
+    ]
+  },
+  {
+    "headline": "Rogue One originally had an ending where characters survived",
+    "post": "Rogue One: A Star Wars Story was originally written with an ending where the main characters survived. Director Gareth Edwards assumed Disney would not allow a dark conclusion.\n\nThe producers ultimately opted for a different direction during development. Further production updates will follow.\n\n#Entertainment #Hollywood #PopCulture",
+    "source": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/Rogue_One",
+    "original_title": "Throwback fan trivia about Rogue One: how the film shaped later superhero or sci-fi movies. Pick ONE specific fact from the text. Do not present it as breaking news.",
+    "kind": "card",
+    "key": "evergreen:rogue-one:how-the-film-shaped-later-superhero-or-sci-fi-movies",
+    "type": "evergreen",
+    "photo_queries": [
+      "Star Wars",
+      "Felicity Jones"
     ]
   }
 ]
