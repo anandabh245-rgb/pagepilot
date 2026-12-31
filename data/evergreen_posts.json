@@ -1,33 +1,5 @@
 [
   {
-    "headline": "Hugh Jackman ate 8,000 calories daily for Wolverine",
-    "post": "Hugh Jackman ate up to 8,000 calories a day to prepare for his return as Logan in Deadpool & Wolverine. To keep the emotional focus strictly on Wolverine and his regrets, the deaths of his fellow X-Men were depicted through sound design only.\n\nWould you rather see more comic-accurate costumes or brand-new variants on the big screen?\n\n#DeadpoolAndWolverine #Wolverine #MCU",
-    "source": "Wikipedia",
-    "source_url": "https://en.wikipedia.org/wiki/Deadpool_%26_Wolverine",
-    "original_title": "Throwback fan trivia about Deadpool & Wolverine: how the film shaped later superhero or sci-fi movies. Pick ONE specific fact from the text. Do not present it as breaking news.",
-    "kind": "card",
-    "key": "evergreen:deadpool-wolverine:how-the-film-shaped-later-superhero-or-sci-fi-movies",
-    "type": "evergreen",
-    "photo_queries": [
-      "Hugh Jackman",
-      "Ryan Reynolds"
-    ]
-  },
-  {
-    "headline": "Force Awakens had a budget of $536 million",
-    "post": "Star Wars: The Force Awakens stands as the second most expensive film ever made with a net budget of $536 million. J.J. Abrams directed the 2015 blockbuster which follows Rey, Finn, Poe, and Han Solo on their search for Luke Skywalker. 🚀\n\nWould you have wanted Brad Bird to direct instead of Abrams? 🎬\n\n#StarWars #TheForceAwakens #BoxOffice",
-    "source": "Wikipedia",
-    "source_url": "https://en.wikipedia.org/wiki/Star_Wars%3A_The_Force_Awakens",
-    "original_title": "Throwback fan trivia about Star Wars: The Force Awakens: a box office, record or release fact. Pick ONE specific fact from the text. Do not present it as breaking news.",
-    "kind": "card",
-    "key": "evergreen:star-wars-the-force-awakens:a-box-office-record-or-release-fact",
-    "type": "evergreen",
-    "photo_queries": [
-      "Star Wars",
-      "Daisy Ridley"
-    ]
-  },
-  {
     "headline": "Fox traded Ego rights for Negasonic power",
     "post": "The filmmakers behind the 2016 Deadpool movie needed special permission from Marvel to change Negasonic Teenage Warhead's comic book powers into a literal warhead. 💥\n\nThat permission came with a creative trade. 20th Century Fox gave Marvel Studios the film rights to the character Ego the Living Planet so James Gunn could use him in Guardians of the Galaxy Vol. 2!\n\nWould you have swapped Ego for that explosive upgrade? 🤔\n\n#Deadpool #Marvel #XMen",
     "source": "Wikipedia",
@@ -108,6 +80,33 @@
     "photo_queries": [
       "Star Wars",
       "Daisy Ridley"
+    ]
+  },
+  {
+    "headline": "Rogue One visual effects supervisor pitched story in 2003",
+    "post": "John Knoll originally pitched the story for Rogue One in 2003 as an episode of the unproduced television series Star Wars: Underworld. He later pitched it again as a film following Disney's acquisition of Lucasfilm in 2012.\n\nFurther updates regarding the production history and behind-the-facts of the Star Wars franchise will follow as they are made available.\n\n#Entertainment #Hollywood #PopCulture",
+    "source": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/Rogue_One",
+    "original_title": "Throwback fan trivia about Rogue One: an interesting behind-the-scenes production fact. Pick ONE specific fact from the text. Do not present it as breaking news.",
+    "kind": "card",
+    "key": "evergreen:rogue-one:an-interesting-behind-the-scenes-production-fact",
+    "type": "evergreen",
+    "photo_queries": [
+      "Star Wars",
+      "Felicity Jones"
+    ]
+  },
+  {
+    "headline": "Chris Evans declined Captain America three times",
+    "post": "Chris Evans turned down the role of Steve Rogers three times before finally signing on for the Marvel Cinematic Universe. He admitted that his early hesitation came entirely from fear before stepping into the iconic boots for Captain America: The First Avenger.\n\nWould you have taken the chance immediately, or would you have walked away like Evans almost did?\n\n#CaptainAmerica #ChrisEvans #MCU",
+    "source": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/Captain_America%3A_The_First_Avenger",
+    "original_title": "Throwback fan trivia about Captain America: The First Avenger: how the film shaped later superhero or sci-fi movies. Pick ONE specific fact from the text. Do not present it as breaking news.",
+    "kind": "card",
+    "key": "evergreen:captain-america-the-first-avenger:how-the-film-shaped-later-superhero-or-sci-fi-movies",
+    "type": "evergreen",
+    "photo_queries": [
+      "Chris Evans"
     ]
   }
 ]
