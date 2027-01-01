@@ -2504,5 +2504,11 @@
     "headline": "Scarlett Johansson personally asked Pattinson for role",
     "type": "news",
     "posted_at": "2026-12-31T22:31:49.210550+00:00"
+  },
+  {
+    "key": "https://comicbook.com/movies/news/thanks-to-doomsday-only-1-movie-in-the-all-time-top-10-isnt-a-sequel-or-part-of-the-mcu/",
+    "headline": "Avengers: Doomsday pushes Titanic out of top 10",
+    "type": "doomsday",
+    "posted_at": "2027-01-01T01:31:42.214927+00:00"
   }
 ]
