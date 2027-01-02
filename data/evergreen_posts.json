@@ -1,32 +1,5 @@
 [
   {
-    "headline": "Fox traded Ego rights for Negasonic power",
-    "post": "The filmmakers behind the 2016 Deadpool movie needed special permission from Marvel to change Negasonic Teenage Warhead's comic book powers into a literal warhead. 💥\n\nThat permission came with a creative trade. 20th Century Fox gave Marvel Studios the film rights to the character Ego the Living Planet so James Gunn could use him in Guardians of the Galaxy Vol. 2!\n\nWould you have swapped Ego for that explosive upgrade? 🤔\n\n#Deadpool #Marvel #XMen",
-    "source": "Wikipedia",
-    "source_url": "https://en.wikipedia.org/wiki/Deadpool_%28film%29",
-    "original_title": "Throwback fan trivia about Deadpool (film): a casting story: who else was considered or how the cast got their roles. Pick ONE specific fact from the text. Do not present it as breaking news.",
-    "kind": "card",
-    "key": "evergreen:deadpool-film:a-casting-story-who-else-was-considered-or-how-the-cast-got-their-roles",
-    "type": "evergreen",
-    "photo_queries": [
-      "Ryan Reynolds"
-    ]
-  },
-  {
-    "headline": "The Dark Knight: First film shot on IMAX",
-    "post": "The Dark Knight made history as the first major motion picture to be filmed using high-resolution IMAX cameras. Christopher Nolan also avoided computer-generated imagery when possible, insisting on practical stunts like flipping an 18-wheel truck.\n\nUpdates will follow as this story continues to develop.\n\n#Entertainment #Hollywood #PopCulture",
-    "source": "Wikipedia",
-    "source_url": "https://en.wikipedia.org/wiki/The_Dark_Knight",
-    "original_title": "Throwback fan trivia about The Dark Knight: a casting story: who else was considered or how the cast got their roles. Pick ONE specific fact from the text. Do not present it as breaking news.",
-    "kind": "card",
-    "key": "evergreen:the-dark-knight:a-casting-story-who-else-was-considered-or-how-the-cast-got-their-roles",
-    "type": "evergreen",
-    "photo_queries": [
-      "Christopher Nolan",
-      "Christian Bale"
-    ]
-  },
-  {
     "headline": "Chris Hemsworth grew a bit bored of Thor",
     "post": "Chris Hemsworth felt a bit bored of portraying Thor after playing the hero four previous times. To shake things up, the Marvel Studios sequel Thor: Ragnarok gave the Avenger shorter hair, a new outfit, a destroyed hammer, and a missing eye! ⚡️\n\nDid you prefer Thor with his classic long hair or this stripped-down look?\n\n#ThorRagnarok #ChrisHemsworth #MarvelCinematicUniverse",
     "source": "Wikipedia",
@@ -107,6 +80,33 @@
     "type": "evergreen",
     "photo_queries": [
       "Chris Evans"
+    ]
+  },
+  {
+    "headline": "Lionsgate once developed a Black Widow movie",
+    "post": "Lionsgate originally acquired the film rights for Black Widow back in 2004 before the project stalled and reverted to Marvel Studios. David Hayter was once attached to write and direct the early adaptation. Would you prefer this early version or the MCU film we finally received? 🎬\n\n#BlackWidow #MarvelStudios #MCU",
+    "source": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/Black_Widow_%282021_film%29",
+    "original_title": "Throwback fan trivia about Black Widow (2021 film): an interesting behind-the-scenes production fact. Pick ONE specific fact from the text. Do not present it as breaking news.",
+    "kind": "card",
+    "key": "evergreen:black-widow-2021-film:an-interesting-behind-the-scenes-production-fact",
+    "type": "evergreen",
+    "photo_queries": [
+      "Scarlett Johansson"
+    ]
+  },
+  {
+    "headline": "Cannon once mistook Spider-Man for a werewolf",
+    "post": "In the 1980s, executives at The Cannon Group bought the film rights and mistakenly believed Spider-Man was a werewolf-like character. They even hired a writer to script Peter Parker as a photographer transformed into a human tarantula by a mad scientist! 🕷️\n\nWould you have watched that bizarre monster version, or are you glad Sam Raimi gave us the web-slinger we know today?\n\n#SpiderMan #Marvel #ThrowbackTrivia",
+    "source": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/Spider-Man_%282002_film%29",
+    "original_title": "Throwback fan trivia about Spider-Man (2002 film): an interesting behind-the-scenes production fact. Pick ONE specific fact from the text. Do not present it as breaking news.",
+    "kind": "card",
+    "key": "evergreen:spider-man-2002-film:an-interesting-behind-the-scenes-production-fact",
+    "type": "evergreen",
+    "photo_queries": [
+      "Spider-Man",
+      "Tobey Maguire"
     ]
   }
 ]
